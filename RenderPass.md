@@ -1,3 +1,5 @@
+
+***
 The RenderPass class is used to instantiate objects, which encapsulate a render state. 
 At draw time, renderpasses are strung together in a renderer to define a rendering pipeline.
 
@@ -62,4 +64,3 @@ while(true)
 	rend.renderToScreen(mainPass.output["outColor"]); 
 }
 ```
-
