@@ -12,6 +12,12 @@ RenderPass(
 * **vertexShader** is an object containing vertex shader byte code.
 * **fragmentShader** is an object containing fragment shader byte code.
 
+| Methods  | Description |
+| ------------- | ------------- |
+| [[SetCommands\|RenderPass:SetCommands]] | Add commands to be executed during the pass |
+
+
+
 > We may later add constructors, allowing for geometry and tesselation shaders.
 
 > At the moment we do not offer support for setting input to non-programmable stages.
