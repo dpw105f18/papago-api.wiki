@@ -6,6 +6,9 @@ We will make an effort to mark which features are implemented, and which aren't.
 
 Classes:
 * [[RenderPass|RenderPass Class]] (Not yet implemented)
+* [[Renderer|Renderer Class]] (Not yet implemented)
+* [[OffscreenRenderer|OffscreenRenderer Class]] (Not yet implemented)
+
 
 Functions:
 * Nothing yet!
