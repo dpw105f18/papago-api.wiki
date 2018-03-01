@@ -1,8 +1,7 @@
 The RenderPass class is used to instantiate objects, which encapsulate a render state. 
 At draw time, renderpasses are strung together in a renderer to define a rendering pipeline.
 
-To instantiate a basic RenderPass call:
-
+## Constructors
 ```c++
 RenderPass(
     VertexShader                vertexShader,
@@ -11,6 +10,8 @@ RenderPass(
 ```
 * **vertexShader** is an object containing vertex shader byte code.
 * **fragmentShader** is an object containing fragment shader byte code.
+
+## Methods
 
 | Methods  | Description |
 | ------------- | ------------- |
