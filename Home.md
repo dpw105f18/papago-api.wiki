@@ -5,4 +5,4 @@ Welcome to the papago-api wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-[[Link Text|WikiLink]] 
+[[Link Text|Test Page]] 
