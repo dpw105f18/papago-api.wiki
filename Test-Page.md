@@ -1,0 +1,1 @@
+Hello my friend. I am a test.
