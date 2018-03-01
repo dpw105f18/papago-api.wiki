@@ -5,7 +5,7 @@ At draw time, renderpasses are strung together in a renderer to define a renderi
 | Methods  | Description |
 | ------------- | ------------- |
 | [[Constructors\|RenderPass::Constructor(s)]] | Renderpass Constructor(s) |
-| [[SetCommands\|RenderPass::SetCommands]] | Add commands to be executed during the pass |
+| [[SetCommands\|RenderPass/SetCommands]] | Add commands to be executed during the pass |
 
 > At the moment we do not offer support for setting input to non-programmable stages.
 
