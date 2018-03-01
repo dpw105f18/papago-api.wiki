@@ -14,7 +14,7 @@ RenderPass(
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[Constructors\|RenderPass::Constructor(s)]] | Add commands to be executed during the pass |
+| [[Constructors\|RenderPass::Constructor(s)]] | Renderpass Constructor(s) |
 | [[SetCommands\|RenderPass::SetCommands]] | Add commands to be executed during the pass |
 
 
