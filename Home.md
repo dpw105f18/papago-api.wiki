@@ -4,13 +4,13 @@ Thus not all features defined in this wiki are implemented at the current point 
 We will make an effort to mark which features are implemented, and which aren't.
 
 
-Classes:
+## Classes:
 * [[RenderPass|RenderPass]] (Not yet implemented)
 * [[Renderer|Renderer]] (Not yet implemented)
 * [[OffscreenRenderer|OffscreenRenderer Class]] (Not yet implemented)
 
 
-Functions:
+## Functions:
 * Nothing yet!
 
 
