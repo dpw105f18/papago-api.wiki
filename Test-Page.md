@@ -1,4 +1,4 @@
-Hello my friend. I am a test.
+
 
 ```c++
 //There is even syntax highlighting!
@@ -6,3 +6,8 @@ Hello my friend. I am a test.
     return 42;
   }
 ```
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
