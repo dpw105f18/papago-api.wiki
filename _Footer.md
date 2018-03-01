@@ -1,1 +1,1 @@
-THE LIMFJORDS-PORTER-WARE LICENSE
+Published under The Limfjords-porter-ware license
