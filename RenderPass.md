@@ -12,10 +12,10 @@ RenderPass(
 * **fragmentShader** is an object containing fragment shader byte code.
 
 ## Methods
-
 | Methods  | Description |
 | ------------- | ------------- |
-| [[SetCommands\|RenderPass:SetCommands]] | Add commands to be executed during the pass |
+| [[Constructors\|RenderPass::Constructor(s)]] | Add commands to be executed during the pass |
+| [[SetCommands\|RenderPass::SetCommands]] | Add commands to be executed during the pass |
 
 
 
