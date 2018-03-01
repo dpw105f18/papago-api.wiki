@@ -7,6 +7,7 @@ Code!
     return 42;
   }
 ```
+Tables!
 
 | First Header  | Second Header |
 | ------------- | ------------- |
