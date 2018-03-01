@@ -1,5 +1,6 @@
+This is just a test page, where we collect together some reference markup.
 
-
+Code!
 ```c++
 //There is even syntax highlighting!
   int meaningOfLife(){
@@ -7,6 +8,7 @@
   }
 ```
 
+Tables!
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
