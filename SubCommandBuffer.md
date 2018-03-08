@@ -5,14 +5,14 @@ Contains GPU commands and is associated with a CommandBuffer Object.
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[clearDepthBuffer\|CommandBuffer/clearDepthBuffer]] | Clear depth buffer contents |
-| [[close\|CommandBuffer/close]] | Close command buffer |
-| [[constructors\|CommandBuffer::constructor(s)]] | CommandBuffer Constructor(s) |
-| [[drawInstanced\|CommandBuffer/draw]] | Draw directly from vertex buffer |
-| [[drawInstanced\|CommandBuffer/drawInstanced]] | Draw using index buffer |
-| [[setDepthBuffer\|CommandBuffer/setDepthBuffer]] | Sets depth buffer used |
-| [[setDepthTest\|CommandBuffer/clearDepthBuffer]] | Sets depth test condition |
-| [[setIndexBuffer\|CommandBuffer/setIndexBuffer]] | Set index buffer |
-| [[setInput\|CommandBuffer/setInput]] | Binds per vertex input |
-| [[setPrimitiveTopology\|CommandBuffer/setPrimitiveTopology]] | Sets toplology of primitives |
-| [[setUniform\|CommandBuffer/setUniform]] | Binds uniform parameter |
+| [[clearDepthBuffer\|SubCommandBuffer/clearDepthBuffer]] | Clear depth buffer contents |
+| [[close\|SubCommandBuffer/close]] | Close command buffer |
+| [[constructors\|SubCommandBuffer::constructor(s)]] | SubCommandBuffer Constructor(s) |
+| [[drawInstanced\|SubCommandBuffer/draw]] | Draw directly from vertex buffer |
+| [[drawInstanced\|SubCommandBuffer/drawInstanced]] | Draw using index buffer |
+| [[setDepthBuffer\|SubCommandBuffer/setDepthBuffer]] | Sets depth buffer used |
+| [[setDepthTest\|SubCommandBuffer/clearDepthBuffer]] | Sets depth test condition |
+| [[setIndexBuffer\|SubCommandBuffer/setIndexBuffer]] | Set index buffer |
+| [[setInput\|SubCommandBuffer/setInput]] | Binds per vertex input |
+| [[setPrimitiveTopology\|SubCommandBuffer/setPrimitiveTopology]] | Sets toplology of primitives |
+| [[setUniform\|SubCommandBuffer/setUniform]] | Binds uniform parameter |
