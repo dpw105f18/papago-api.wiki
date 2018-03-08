@@ -11,6 +11,7 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
 * [[FragmentShader|FragmentShader]] (Not yet implemented)
 * [[GraphicsQueue|GraphicsQueue]] (Not yet implemented)
 * [[Image|Image]] (Not yet implemented)
+* [[RenderPass|RenderPass]] (Not yet implemented)
 * [[Sampler2D|Sampler2D]] (Not yet implemented)
 * [[SubCommandBuffer|SubCommandBuffer]] (Not yet implemented)
 * [[Surface|Surface]] (Not yet implemented)
