@@ -2,8 +2,6 @@
 ***
 Contains GPU commands, which are later executed according to the submission sequence.
 
-
-
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
