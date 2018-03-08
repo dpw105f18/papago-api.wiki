@@ -7,6 +7,7 @@ Contains GPU commands, which are later executed according to the submission sequ
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
+| [[clearDepthBuffer\|CommandBuffer/clearDepthBuffer]] | Clear depth buffer contents |
 | [[close\|CommandBuffer/close]] | Close command buffer |
 | [[constructors\|CommandBuffer::constructor(s)]] | CommandBuffer Constructor(s) |
 | [[drawInstanced\|CommandBuffer/draw]] | Draw directly from vertex buffer |
@@ -18,6 +19,6 @@ Contains GPU commands, which are later executed according to the submission sequ
 | [[setInput\|CommandBuffer/setInput]] | Binds per vertex input |
 | [[setPrimitiveTopology\|CommandBuffer/setPrimitiveTopology]] | Sets toplology of primitives |
 | [[setUniform\|CommandBuffer/setUniform]] | Binds uniform parameter |
-| [[clearDepthBuffer\|CommandBuffer/clearDepthBuffer]] | Clear depth buffer contents |
+
 
 > At the moment we do not offer support for setting input to non-programmable stages.
