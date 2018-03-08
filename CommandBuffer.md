@@ -19,6 +19,3 @@ Contains GPU commands, which are later executed according to the submission sequ
 | [[setInput\|CommandBuffer/setInput]] | Binds per vertex input |
 | [[setPrimitiveTopology\|CommandBuffer/setPrimitiveTopology]] | Sets toplology of primitives |
 | [[setUniform\|CommandBuffer/setUniform]] | Binds uniform parameter |
-
-
-> At the moment we do not offer support for setting input to non-programmable stages.
