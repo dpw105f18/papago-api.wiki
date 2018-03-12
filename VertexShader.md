@@ -1,5 +1,5 @@
 ***
-Represent a fragment shader and its bytecode in the graphics pipeline.
+Represent a vertex shader and its bytecode in the graphics pipeline.
 
 
 ## Methods
