@@ -15,5 +15,6 @@ Contains GPU commands, which are later executed according to the submission sequ
 | [[setDepthTest\|CommandBuffer/clearDepthBuffer]] | Sets depth test condition |
 | [[setIndexBuffer\|CommandBuffer/setIndexBuffer]] | Set index buffer |
 | [[setInput\|CommandBuffer/setInput]] | Binds per vertex input |
+| [[setInterleavedInput\|CommandBuffer/setInterleavedInput]] | Binds interleaved vertex input |
 | [[setPrimitiveTopology\|CommandBuffer/setPrimitiveTopology]] | Sets toplology of primitives |
 | [[setUniform\|CommandBuffer/setUniform]] | Binds uniform parameter |
