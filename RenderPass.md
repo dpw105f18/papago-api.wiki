@@ -6,7 +6,7 @@ At draw time, renderpasses are strung together in a renderer to define a renderi
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[Constructors\|RenderPass::Constructor(s)]] | Renderpass Constructor(s) |
-| [[GetNextCommandBuffer\|RenderPass/GetNextCommandBuffer]] | Creates a new command buffer in sequence. |
+| [[constructors\|RenderPass::constructor(s)]] | Renderpass Constructor(s) |
+| [[getNextCommandBuffer\|RenderPass/getNextCommandBuffer]] | Creates a new command buffer in sequence. |
 
 > At the moment we do not offer support for setting input to non-programmable stages.
