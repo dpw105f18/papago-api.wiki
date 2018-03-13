@@ -46,15 +46,15 @@ cBuf1.setDepthTest(DepthTest::DEPTH_LESS);
 SubCommandBuffer sBuf1 = device.createSubCommandBuffer(SubCommandBuffer::REUSE);
 sBuf1.begin(shadowPass);
 for(Object& obj : objects){
-	BufferResource dmvpRes = device.createResource();
+	BufferResource dmvpRes = device.createBufferResource();
 	dmvpRes.upload(obj.depthMVP);
     sBuf1.setUniform("depthMVP", dmvpRes);
 	
 	//obj.depthMVP = /*...*/; //<-- does not affect resource!
 	
 	
-    sBuf1.setInput("position", device.createResource().upload(obj.position));
-    sBuf1.setIndexBuffer(device.createResource().upload(obj.indices)); 
+    sBuf1.setInput("position", device.createBufferResource().upload(obj.position));
+    sBuf1.setIndexBuffer(device.createBufferResource().upload(obj.indices)); 
     sBuf1.drawInstanced(obj.indices.size(), 1, 0, 0);
 }
 sBuf1.end();
@@ -75,14 +75,14 @@ cBuf2.setUniform("shadowMap", shadowDepthBuffer, sampler);	//<-- shows dependenc
 SubCommandBuffer sBuf2 = device.createSubCommandBuffer(SubCommandBuffer::REUSE);
 sBuf2.begin(mainPass);
 for(auto& obj : objects){	
-    sBuf2.setUniform("MVP", device.createResource().upload(obj.MVP));
-    sBuf2.setUniform("depthBiasMVP", device.createResource().upload(obj.depthBiasMVP));
-    sBuf2.setInput("position", device.createResource().upload(obj.positions));
-    sBuf2.setInput("color", device.createResource().upload(obj.colors));
+    sBuf2.setUniform("MVP", device.createBufferResource().upload(obj.MVP));
+    sBuf2.setUniform("depthBiasMVP", device.createBufferResource().upload(obj.depthBiasMVP));
+    sBuf2.setInput("position", device.createBufferResource().upload(obj.positions));
+    sBuf2.setInput("color", device.createBufferResource().upload(obj.colors));
 	
 	//sBuf2.setInterleavedInput({"position", "uv", "norm"}, vertexbufferResource);
 	
-    sBuf2.setIndexBuffer(device.createResource().upload(obj.indices));
+    sBuf2.setIndexBuffer(device.createBufferResource().upload(obj.indices));
     sBuf2.drawInstanced(obj.indices.size(), 1, 0, 0);
 }
 sBuf2.end();
