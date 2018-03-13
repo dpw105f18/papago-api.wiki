@@ -24,7 +24,7 @@ VertexShader vertexShader = VertexShader::compileFromFile("main.vert");
 FragmentShader fragmentShader = FragmentShader::compileFromFile("main.frag"); 
 RenderPass mainPass = RenderPass(vertexShader, fragmentShader); 
 
-SwapChain swapChain = device.createSwapChain(RGBA,3, SwapChain::FIFO_BUFFERING, surface);
+SwapChain swapChain = device.createSwapChain(Format::RGBA,3, SwapChain::FIFO_BUFFERING, surface);
 
 ImageResource depthBuffer = device.createImageResource(surface.width(), surface.height(), S32Float, ImageResource::IMAGE_DEPTH_BUFFER);
 ImageResource shadowDepthBuffer = device.createImageResource(1024, 1024, API::S32Float, ImageResource::IMAGE_DEPTH_BUFFER);
