@@ -41,15 +41,15 @@ int main()
    RenderPass mainPass = device.createRenderPass(mainProgram, swapChain);
    mainPass.setTopology(Topology::eTriangle);
 
-   ImageResource depthBuffer...
-   ImageResource shadowDepthBuffer...
+   ImageResource depthBuffer = device.createDepthBuffer(...);
+   ImageResource shadowDepthBuffer = device.createDepthBuffer(...);
    GraphicsQueue graphicsQueue = device.createGraphicsQueue(swapChain);
    Sampler sampler = device.CreateTextureSampler2D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirrorClampToEdge, TextureWrapMode::eMirrorClampToEdge);
 
    CommandBuffer cBuf1 = device.createCommandBuffer(Usage::eReset);
    cBuf1.begin(shadowPass);
    cBuf1.setDepthBuffer(shadowDepthBuffer);
-   cBuf1.clearDepthBuffer();
+   cBuf1.clearDepthBuffer(1);
    cBuf1.setDepthTest(DepthTest::eDepthLess);
 
    SubCommandBuffer sBuf1 = device.createSubCommandBuffer(SubCommandBuffer::eReuse);
@@ -60,7 +60,7 @@ int main()
      dmvpRes.upload(obj.depthMVP);
  
      sBuf1.setUniform("depthMVP", dmvpRes);
-     sBuf1.setInput();
+     sBuf1.setInput(...);
      sBuf1.setIndexBuffer(indexBuffer);
      sBuf1.drawIndexed(obj.indicies.size());
    }
@@ -75,19 +75,19 @@ int main()
    cBuf2.clearFrameBuffer(0.5f, 0.7f, 0.3,f 1.0f);
    cBuf2.clearDepthBufer(1.0f);
    cBuf2.setDepthTest(DepthTest::eDepthLess);
-   cBuf2.setUniform(...)
+   cBuf2.setUniform("shadowMap", shadowDepthBuffer);
 
    SubCommandBuffer sBuf2 = device.createSubCommandBuffer(SubCommandBuffer::eReuse)
    sBuf2.begin(mainPass);
    for(auto& obj : objects ) 
    {
-      sBuf2.setUniform();
-      sBuf2.setUniform();
-      sBuf2.setInput();
-      sBuf2.setInput();
+      sBuf2.setUniform("MVP", );
+      sBuf2.setUniform("depthBiasMVP", );
+      sBuf2.setInput("position", );
+      sBuf2.setInput("color", );
 
-      sBuf2.setIndexBuffer();
-      sBuf2.drawInstanced();
+      sBuf2.setIndexBuffer(...,...);
+      sBuf2.drawInstanced(obj.indicies.size(), 1, 0, 0);
    }
 sBuf2.end();
 
