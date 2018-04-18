@@ -94,9 +94,13 @@ sBuf2.end();
 cBuf2.executeSubCommands(sBuf2);
 cBuf2.end();
 
+std::vector<CommandBuffer> commandBuffers
+commandBuffers.push_back(std::move(cBuf1));
+commandBuffers.push_back(std::move(cBuf2));
+
 while(true)
 {
-   graphicsQueue.present();
+   graphicsQueue.present(commandBuffers);
 }
 
 ```
