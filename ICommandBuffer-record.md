@@ -7,5 +7,5 @@ void record(IRenderPass&, IImageResource&, std::function<void(IRecordingCommandB
 | IRenderPass| which renderpass is intended for the commandbuffer|
 | ISwapchain| which swapchain is intended for the commandbuffer |
 | frameIndex| which framebuffer in the swapchain is intended for the commandbuffer |
-| IImageResource|  |
-| std::function<void(IRecordingCommandBuffer&)>| Please see IRecordingCommanderBuffer |
+| IImageResource|  
+| std::function<void(IRecordingCommandBuffer&)>| Please see IRecordingCommandBuffer |
