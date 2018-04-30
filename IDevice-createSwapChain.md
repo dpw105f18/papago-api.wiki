@@ -1,4 +1,4 @@
 ## Methods
 | Method  | Input | Description
 | ------------- | ------------- |------------- |
-| unique_ptr\<ISwapchain\> createSwapChain | Format format, &nbsp; size_t framebufferCount, &nbsp; PresentMode prefferedPresentMode | format specifies in which format the framebuffers in the swapchain will be contained. framebufferCount specifies how many framebuffers the swapchain will contain. preferredPresentMode is an Enum which specifies the PresentMode to be used.
+| unique_ptr\<ISwapchain\> createSwapChain | Format format, <br/> size_t framebufferCount, <br/> PresentMode prefferedPresentMode | format specifies in which format the framebuffers in the swapchain will be contained. framebufferCount specifies how many framebuffers the swapchain will contain. preferredPresentMode is an Enum which specifies the PresentMode to be used.
