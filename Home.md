@@ -18,6 +18,7 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
 * [[SwapChain|SwapChain]] (Not yet implemented)
 * [[VertexShader|VertexShader]] (Not yet implemented)
 
+* [[IDevice|IDevice]]
 
 ## Examples
 * [[Shadow Mapping|Shadow Mapping]] (Not yet implemented)
