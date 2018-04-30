@@ -28,6 +28,7 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
 * [[IRenderPass|IRenderPass]]
 * [[ISampler|ISampler]]
 * [[IShader|IShader]]
+* [[IShaderProgram|IShaderProgram]]
 * [[ISurface|ISurface]]
 * [[ISwapChain|ISwapChain]]
 * [[Parser|Parser]]
