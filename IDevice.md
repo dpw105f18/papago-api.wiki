@@ -8,9 +8,7 @@ class desc.
 | [[createVertexBuffer\|IDevice/createVertexBuffer]] | Creates a vertex buffer |
 | [[createIndexBuffer\|IDevice/createIndexBuffer]] | Creates a index buffer |
 | [[createUniformBuffer\|IDevice/createUniformBuffer]] | Creates a uniform buffer |
-| [[createTextureSampler1D\|IDevice/createTextureSampler1D]] | Creates a 1 dimensional texture sampler |
-| [[createTextureSampler2D\|IDevice/createTextureSampler2D]] | Creates a 2 dimensional texture sampler |
-| [[createTextureSampler3D\|IDevice/createTextureSampler3D]] | Creates a 3 dimensional texture sampler |
+| [[createTextureSampler1D\|IDevice/createTextureSamplerD]] | Creates a 1, 2 or 3 dimensional texture sampler |
 | [[createTexture2D\|IDevice/createTexture2D]] | Creates a 2 dimensional texture |
 | [[createCommandBuffer\|IDevice/createCommandBuffer]] | Creates a commandbuffer |
 | [[createShaderProgram\|IDevice/createShaderProgram]] | Creates a shader program |
