@@ -1,5 +1,5 @@
 ## EXAMPLES
-void record(IRenderPass&, ISwapchain&, size_t frameIndex, std::function<void(IRecordingCommandBuffer&)>) <br>
+void record(IRenderPass&, ISwapchain&, size_t frameIndex, std::function<void(IRecordingCommandBuffer&)>) <br><br>
 void record(IRenderPass&, IImageResource&, std::function<void(IRecordingCommandBuffer&)>)
 
 | Parameter | Description |
