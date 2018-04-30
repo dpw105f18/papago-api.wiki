@@ -1,9 +1,9 @@
 ## EXAMPLEsS
-unique_ptr\<ISampler\> createTextureSampler3D\<uint32_t\>(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
+unique_ptr\<ISampler\> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
 
-unique_ptr\<ISampler\> createTextureSampler2D\<uint32_t\>(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
+unique_ptr\<ISampler\> createTextureSampler2D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
 
-unique_ptr\<ISampler\> createTextureSampler1D\<uint32_t\>(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
+unique_ptr\<ISampler\> createTextureSampler1D(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
 
 | Parameter | Description |
 | ------------- | ------------- |
