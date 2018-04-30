@@ -4,5 +4,5 @@ class desc.
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[compileVertexShader\|Parser/compileVertexShader]] | Compiles a .vert (written in GLSL) file into byte code|
-| [[compileFragmentShader\|Parser/compileFragmentShader]] | Compiles a .frag (written in GLSL) file into byte code |
+| [[compileVertexShader\|Parser/compileVertexShader]] | Compiles a .vert file (written in GLSL) into byte code|
+| [[compileFragmentShader\|Parser/compileFragmentShader]] | Compiles a .frag file (written in GLSL) into byte code |
