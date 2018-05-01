@@ -1,0 +1,3 @@
+##Example 
+
+IRecordingCommandBuffer& setIndexBuffer(IBufferResource&)
