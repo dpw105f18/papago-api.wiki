@@ -4,6 +4,8 @@ IRecordingCommandBuffer& drawIndexed
 
 | Parameter | Description |
 | ------------- | ------------- |
-| vertex_data | vertex_da. |
-| vertex_data | vertex_da. |
-| vertex_data | vertex_da. |
+| indexCount| How many verticies do we draw |
+| instanceCount | How many instances are we using |
+| firstIndex | Where is the first index located |
+| vertexOffset | What offset is there for the vertex data? |
+| firstInstance | ... |
