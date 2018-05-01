@@ -9,6 +9,6 @@ class desc.
 | [[getFormat\|ISwapchain/getFormat]] | Creates a Windows 32 Bit Surface alongside with a handle |
 
 ## Enum
-| Parameter |
+| PresentMode |
 | ------------- |
 | eMailbox | 
