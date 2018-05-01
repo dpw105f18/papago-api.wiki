@@ -8,5 +8,7 @@ class desc.
 | [[getHeight\|ISwapchain/getHeight]] | Returns the height of the surface |
 | [[getFormat\|ISwapchain/getFormat]] | Creates a Windows 32 Bit Surface alongside with a handle |
 
-## Enums
-| presentMode | eMailbox |
+## Enum
+| Parameter |
+| ------------- |
+| eMailbox | 
