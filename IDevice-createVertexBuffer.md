@@ -31,6 +31,7 @@ int main()
    //Create a Vertex Buffer
    auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
    {
+      //Verticies for a triangle
       { 0.0 , -0.5 },
       { 0.5 , 0.5 },
       { -0.5 , 0.5 }
