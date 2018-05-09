@@ -1,5 +1,4 @@
-***
-class desc.
+IDevice is an interface which grants use of a GPU on a given computer, it has the following functions available to developers:
 
 ## Methods
 | Methods  | Description |
