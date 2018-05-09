@@ -6,8 +6,8 @@ unique_ptr\<IBufferResource\> createVertexBuffer(vector\<T\> vertex_data)
 | vertex_data | vertex_data is a vector which may consist of any type of data. Vertex_data data is turned into a buffer resource and then uploaded to the GPU. |
 
 ```c++
+#include <vector>
 #include "idevice.hpp"
-#include "api_enums.hpp"
 
 struct vec2
 {
@@ -29,7 +29,7 @@ int main()
    auto& device = [0];
 
    //Create a Vertex Buffer
-   auto vertexBufferExample = device->createVertexBuffer(std::vector<Vertex>
+   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
    {
       { 0.0 , -0.5 },
       { 0.5 , 0.5 },
