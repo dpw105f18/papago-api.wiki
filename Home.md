@@ -7,18 +7,6 @@ We will make an effort to mark which features are implemented, and which aren't.
 We are building an API on top of Vulkan to rival OpenGL, while still keeping that Vulkan flavor.
 
 ## Classes
-* [[CommandBuffer|CommandBuffer]] (Not yet implemented)
-* [[FragmentShader|FragmentShader]] (Not yet implemented)
-* [[GraphicsQueue|GraphicsQueue]] (Not yet implemented)
-* [[Image|Image]] (Not yet implemented)
-* [[RenderPass|RenderPass]] (Not yet implemented)
-* [[Sampler2D|Sampler2D]] (Not yet implemented)
-* [[SubCommandBuffer|SubCommandBuffer]] (Not yet implemented)
-* [[Surface|Surface]] (Not yet implemented)
-* [[SwapChain|SwapChain]] (Not yet implemented)
-* [[VertexShader|VertexShader]] (Not yet implemented)
-***********************************************************************
-
 * [[IDevice|IDevice]]
 * [[IBufferResource|IBufferResource]]
 * [[ICommandBuffer|ICommandBuffer]]
