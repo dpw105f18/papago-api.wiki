@@ -9,9 +9,9 @@ unique_ptr\<IBufferResource\> createVertexBuffer(vector\<T\> vertex_data)
 #include "idevice.hpp"
 #include "api_enums.hpp"
 
-struct Vertex
+struct vec2
 {
-   vec3 m_position;
+   float x, y;
 };
 
 int main()
@@ -31,9 +31,9 @@ int main()
    //Create a Vertex Buffer
    auto vertexBufferExample = device->createVertexBuffer(std::vector<Vertex>
    {
-      { -0.5 , -0.5, 0.5 },
-      { -0.5 , 0.5, 0.5 },
-      { 0.5 , 0.5, 0.5 }
+      { 0.0 , -0.5 },
+      { 0.5 , 0.5 },
+      { -0.5 , 0.5 }
    }
 }
 ```
