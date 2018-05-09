@@ -24,6 +24,7 @@ int main()
       {} /*surface*/, 
       {}/* features */, ¨
       extensions);
+   //Choose the first GPU which supports SwapChains
    auto& device = [0];
 
    //Create a SwapChain
