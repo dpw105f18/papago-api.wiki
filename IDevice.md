@@ -1,10 +1,5 @@
 IDevice is an interface which grants use of a GPU on a given computer. It is used for creaing Vertex, Index, Uniform and Command buffers, Textures, texture Samplers, Graphicsqueues and Renderpasses.
 
-Exception | Error Code | Description
----|---|---
-std::system_error|-1|out of host memory
-std::system_error|-2|out of device memory
-
 It has the following functions available to developers:
 ## Methods
 | Methods  | Description |
