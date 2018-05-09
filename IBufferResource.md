@@ -1,9 +1,12 @@
-***
-class desc.
+defined in header `"ibufferresource.hpp"`
+
+`class IBufferResource;`
+
+IBufferResource is an interface to a buffer in the GPU.
 
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[upload\|IBufferResource/upload]] | uploads a buffer on to the GPU |
-| [[download\|IBufferResource/download]] | download a buffer from the GPU |
+| [[upload\|IBufferResource/upload]] | uploads data to the buffer |
+| [[download\|IBufferResource/download]] | download the data from the buffer |
 | [[inUse\|IBufferResource/inuse]] | tells if a buffer is currently being used by the GPU |
