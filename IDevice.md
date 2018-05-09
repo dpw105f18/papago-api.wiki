@@ -1,4 +1,4 @@
-IDevice is an interface which grants use of a GPU on a given computer. 
+IDevice is an interface which grants use of a GPU on a given computer. It is used for creaing Vertex, Index, Uniform and Command buffers, Textures, texture Samplers, Graphicsqueues and Renderpasses.
 
 
 It has the following functions available to developers:
