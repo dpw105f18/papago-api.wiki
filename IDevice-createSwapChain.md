@@ -2,6 +2,7 @@
 unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode)
 
 createSwapchain will throw an runtime error stating  if a non-supported present mode is used. Any other error is due to incorrect usage of the method.
+
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
