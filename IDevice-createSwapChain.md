@@ -22,7 +22,7 @@ int main()
    //Search for GPUs that supports the use of SwapChains
    auto devices = IDevice::enumerateDevices(
       {} /*surface*/, 
-      {} /*features*/, ¨
+      {} /*features*/,
       extensions);
    //Choose the first GPU which supports SwapChains
    auto& device = [0];
