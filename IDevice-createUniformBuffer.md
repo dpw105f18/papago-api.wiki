@@ -12,7 +12,6 @@ std::system_error|-2|out of device memory
 
 
 ```c++
-#include <vector>
 #include "idevice.hpp"
 
 struct vec2
