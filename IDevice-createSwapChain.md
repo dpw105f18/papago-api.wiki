@@ -1,7 +1,7 @@
 ## EXAMPLE
 unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode)
 
-createSwapchain will throw an runtime error stating "Unknown presentmode" if a non-supported present mode is used. Any other error is dude to incorrect usage of the method.
+createSwapchain will throw an runtime error stating "Unknown presentmode" if a non-supported present mode is used. Any other error is due to incorrect usage of the method.
 
 | Parameter | Description |
 | ------------- | ------------- |
