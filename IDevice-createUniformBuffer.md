@@ -11,3 +11,30 @@ std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 
 
+```c++
+#include <vector>
+#include "idevice.hpp"
+
+struct vec2
+{
+   float x, y;
+};
+
+int main()
+{
+
+   auto hwnd = StartWindow(800, 600);
+   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+
+   //Find a GPU
+   auto devices = IDevice::enumerateDevices(
+      surface, 
+      {} /*features*/,
+      {} /*extensions*/);
+   //Use the first GPU which is suitable
+   auto& device = [0];
+
+   //Create a uniform buffer, it can be used later during command recording.
+   auto uniformBufferExample = device->createUniformBuffer(sizeof(vec2));
+}
+```
