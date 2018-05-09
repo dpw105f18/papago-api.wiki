@@ -7,8 +7,14 @@ unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount,
 | framebufferCount     | specifies how many framebuffers the swapchain will contain.|
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
-```c++
-test 
-```
+Example of createSwapchain
 
-test1
+```c++
+#include "idevice.hpp"
+#include "api_enums.hpp"
+
+auto devices = IDevice::enumerateDevices(*surface, features, extensions);
+auto& device = [0];
+
+auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
+```
