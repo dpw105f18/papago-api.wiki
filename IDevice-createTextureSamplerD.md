@@ -12,3 +12,33 @@ unique_ptr\<ISampler\> createTextureSampler1D(Filter magFilter, Filter minFilter
 | modeU| fill me |
 | modeV| fill me |
 | modeW| fill me|
+
+```c++
+#include <vector>
+#include "idevice.hpp"
+
+struct vec2
+{
+   float x, y;
+};
+
+int main()
+{
+
+   auto hwnd = StartWindow(800, 600);
+   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+
+   //Find a GPU
+   auto devices = IDevice::enumerateDevices(
+      surface, 
+      {} /*features*/,
+      {} /*extensions*/);
+   //Use the first GPU which is suitable
+   auto& device = [0];
+
+   //Examples of how to make 1, 2 and 3D texture samplers. They are later used during recording of commands. 
+   auto sampler1D = device->createTextureSampler1D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat);
+   auto sampler2D = device->createTextureSampler2D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat, TextureWrapMode::eMirrorClampToEdge);
+   auto sampler3D = device->createTextureSampler3D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat, TextureWrapMode::eMirrorClampToEdge, TextureWrapMode::eMirroredRepeat);
+}
+```
