@@ -64,8 +64,13 @@ HWND create_window(size_t width, size_t height){
 
 int main() {
   HWND hWnd = create_window(window_width, window_height);
-  std::unique_ptr<ISurface> surface = ISurface::createWin32Surface(window_width, window_height, hWnd);
-  std::unique_ptr<IDevice> devices = IDevice::enumerateDevices(*surface, {}  /* features */, {} /* extensions */);
+  std::unique_ptr<ISurface> surface = ISurface::createWin32Surface(
+    window_width, window_height, 
+    hWnd);
+  std::unique_ptr<IDevice> devices = IDevice::enumerateDevices(
+    *surface, 
+    {}  /* features */, 
+    {} /* extensions */);
 
   std::unique_ptr<IBufferResource> vertex_buffer = device->createVertexBuffer(vertices);
   std::unique_ptr<IBufferResource> index_buffer = device->createIndexBuffer(indices);
