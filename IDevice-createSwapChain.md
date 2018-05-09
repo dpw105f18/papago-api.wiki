@@ -15,7 +15,10 @@ Example of createSwapchain
 
 int main()
 {
-   auto devices = IDevice::enumerateDevices(*surface, features, extensions);
+   IDevice::Extensions extensions;
+   extensions.swapchain = true;
+
+   auto devices = IDevice::enumerateDevices({} /*surface*/, {}/* features */, extensions);
    auto& device = [0];
 
    auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
