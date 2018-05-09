@@ -1,4 +1,4 @@
-`template<typename T> void upload(const vector<T>& data);`
+`template<typename T> void upload(const std::vector<T>& data);`
 
 Copies the data from the vector into the buffer.
 
