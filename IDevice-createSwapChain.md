@@ -15,12 +15,18 @@ Example of createSwapchain
 
 int main()
 {
+   //Enable the SwapChain extension
    IDevice::Extensions extensions;
    extensions.swapchain = true;
 
-   auto devices = IDevice::enumerateDevices({} /*surface*/, {}/* features */, extensions);
+   //Search for GPUs that supports the use of SwapChains
+   auto devices = IDevice::enumerateDevices(
+      {} /*surface*/, 
+      {}/* features */, ¨
+      extensions);
    auto& device = [0];
 
+   //Create a SwapChain
    auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
 }
 ```
