@@ -1,6 +1,11 @@
 ## EXAMPLE
 unique_ptr\<IBufferResource\> createVertexBuffer(vector\<T\> vertex_data)
 
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+
 | Parameter | Description |
 | ------------- | ------------- |
 | vertex_data | vertex_data is a vector which may consist of any type of data. Vertex_data data is turned into a buffer resource and then uploaded to the GPU. |
