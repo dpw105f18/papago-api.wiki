@@ -1,4 +1,6 @@
-Presents the next image to the surface.
+Executes the submitted command buffers and presents the result to the surface.
+This method is not blocking, as the presenting is done on the GPU.
+To ensure this operation is complete use `IGraphicsQueue::wait()`.
 
 Exception Type | Error Code | Description
 ---|---|---
