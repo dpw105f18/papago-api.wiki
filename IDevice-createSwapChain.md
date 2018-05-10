@@ -21,7 +21,6 @@ Example of createSwapchain
 #include "idevice.hpp"
 #include "api_enums.hpp"
 #include "iswapchain.hpp"
-#include "ishader_program.hpp"
 
 int main()
 {
