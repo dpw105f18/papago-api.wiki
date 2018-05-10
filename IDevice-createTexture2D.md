@@ -7,3 +7,23 @@ unique_ptr\<IImageResource\> createTexture2D (size_t width, size_t height, Forma
 | height | specifies the height of the texture. |
 | format | which format the texture will be stored as |
 
+```c++
+#include "idevice.hpp"
+#include "api_enums.hpp"
+
+int main()
+{
+   auto hwnd = StartWindow(800, 600);
+   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+
+   //Find a GPU
+   auto devices = IDevice::enumerateDevices(
+      surface, 
+      {} /*features*/,
+      {} /*extensions*/);
+   //Use the first GPU which is suitable
+   auto& device = [0];
+
+   auto textureExample = device->createTexture2D(800, 600, Format::eR8G8B8A8Unorm);
+}
+```
