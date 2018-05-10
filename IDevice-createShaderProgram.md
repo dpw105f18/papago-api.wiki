@@ -10,6 +10,7 @@ unique_ptr\<IShaderProgram\> createShaderProgram (IVertexShader &vertexShader, I
 #include "isurface.hpp"
 #include "idevice.hpp"
 #include "parser.hpp"
+#include "ishader_program.hpp"
 
 int main()
 {
