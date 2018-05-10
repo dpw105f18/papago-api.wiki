@@ -1,5 +1,7 @@
 uint32_t getHeight()
 
+returns the height the swapchain was given during its creation.
+
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
