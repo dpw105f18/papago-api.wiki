@@ -5,6 +5,13 @@ unique_ptr\<IGraphicsQueue\> createGraphicsQueue(ISwapchain& swapChain)
 | ------------- | ------------- |
 | swapChain | swapchain is used to associate it with a graphicsqueue. |
 
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
+
+
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
