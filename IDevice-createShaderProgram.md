@@ -6,19 +6,10 @@ unique_ptr\<IShaderProgram\> createShaderProgram (IVertexShader &vertexShader, I
 | vertexShader | vertexShader is a shader program contained in byte format, its used to create a full shaderprogram that is to be used in a renderpass. |
 | fragmentShader | fragmentShader is a shader program contained in byte format, its used used to create a full shaderprogram that is to be used in a renderpass. |
 
-
-| Parameter | Description |
-| ------------- | ------------- |
-| format               | specifies in which format the framebuffers in the swapchain will be contained.|
-| framebufferCount     | specifies how many framebuffers the swapchain will contain.|
-| preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
-
-Example of createSwapchain
-
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
-#include "api_enums.hpp"
+#include "parser.hpp"
 
 int main()
 {
