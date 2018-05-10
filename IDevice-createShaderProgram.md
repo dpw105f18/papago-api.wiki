@@ -18,12 +18,12 @@ int main()
    auto hwnd = StartWindow(800, 600);
    auto surface = ISurface:createWin32Surface(800, 600, hwnd);
 
-   //Search for GPUs that supports the use of SwapChains
+   //Search for GPUs
    auto devices = IDevice::enumerateDevices(
       surface, 
       {} /*features*/,
       {} /*extensions*/);
-   //Choose the first GPU which supports SwapChains
+   //Choose the first GPU
    auto& device = [0];
 
    //Find the GLSL-SPIRV compiler
