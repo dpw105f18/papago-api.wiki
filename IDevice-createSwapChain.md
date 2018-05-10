@@ -21,10 +21,10 @@ Example of createSwapchain
 #include "idevice.hpp"
 #include "api_enums.hpp"
 #include "iswapchain.hpp"
+#include "ishader_program.hpp"
 
 int main()
 {
-
    auto hwnd = StartWindow(800, 600);
    auto surface = ISurface:createWin32Surface(800, 600, hwnd);
 
@@ -42,5 +42,15 @@ int main()
 
    //Create a SwapChain
    auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
+   //Get the path to the GLSL-SPIRV compiler
+   auto parser = Parser("[Filepath to VulkanSDK]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
+
+   //Compilation of shaders
+   auto vertexShader = parser.compileVertexShader(readFile("shader/vertexShader.vert"), "main");
+   auto fragmentShader = parser.compileVertexShader(readFile("shader/fragmentShader.frag"), "main");
+   //Creation of shader program
+   auto shaderProgram = device->createShaderProgram(*vertexShader, *fragmentShader);
+   //Creation of RenderPass: This is where the getters from ISwapChain become useful.
+   auto renderPass = device->createRenderPass(*shaderProgram, swpaChain->getWidth(), swapChain->getHeight(), swapChain->getFormat(), Format::eD32Sfloat);
 }
 ```
