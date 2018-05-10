@@ -29,7 +29,7 @@ int main()
       {} /*extensions*/);
    //Use the first GPU which is suitable
    auto& device = [0];
-
+   //create a 2D texture
    auto textureExample = device->createTexture2D(800, 600, Format::eR8G8B8A8Unorm);
 }
 ```
