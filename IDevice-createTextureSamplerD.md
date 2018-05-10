@@ -13,6 +13,12 @@ unique_ptr\<ISampler\> createTextureSampler1D(Filter magFilter, Filter minFilter
 | modeV| fill me |
 | modeW| fill me|
 
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+std::system_error|-10|too many objects
+
 ```c++
 #include <vector>
 #include "idevice.hpp"
