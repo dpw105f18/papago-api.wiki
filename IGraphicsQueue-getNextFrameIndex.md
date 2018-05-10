@@ -3,7 +3,7 @@
 Retrieves the index of the frame to be presented.
 `IGraphicsQueue::present()` must be called between calls to this function, and this function must be called before the first call to `IGraphicsQueue::present()`.
 
-## Return
+### Return
 the index of the next frame to be rendered. 
 
 Exception Type | Error Code | Description
