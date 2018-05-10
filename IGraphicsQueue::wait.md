@@ -73,5 +73,6 @@ int main() {
     3, 
     IDevice::PresentMode::eMailbox);
   auto gq = d->createGraphicsQueue(*sc);
+  gq->wait(); // Nothing is currently submittet so, this should return instantly
 }
 ```
