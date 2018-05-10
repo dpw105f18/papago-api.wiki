@@ -16,6 +16,7 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 #include "isurface.hpp"
 #include "idevice.hpp"
 #include "api_enums.hpp"
+#include "iswapchain.hpp"
 
 int main()
 {
