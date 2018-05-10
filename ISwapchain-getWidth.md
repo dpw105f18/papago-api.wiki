@@ -1,5 +1,8 @@
 uint32_t getWidth()
 
+returns the width the swapchain was given during its creation.
+
+
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
