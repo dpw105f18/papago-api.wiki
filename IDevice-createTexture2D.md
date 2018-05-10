@@ -7,6 +7,12 @@ unique_ptr\<IImageResource\> createTexture2D (size_t width, size_t height, Forma
 | height | specifies the height of the texture. |
 | format | which format the texture will be stored as |
 
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+
+
 ```c++
 #include "idevice.hpp"
 #include "api_enums.hpp"
