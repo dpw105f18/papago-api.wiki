@@ -73,7 +73,10 @@ int main() {
     {} /* features */, 
     extensions);
   auto& d = devices[0]; 
-  auto sc = d->createSwapChain(Format::eR8G8B8A8Unorm, 3, IDevice::PresentMode::eMailbox);
+  auto sc = d->createSwapChain(
+    Format::eR8G8B8A8Unorm, 
+    3, 
+    IDevice::PresentMode::eMailbox);
   auto gq = d->createGraphicsQueue(*sc);
 }
 ```
