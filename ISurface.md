@@ -1,5 +1,5 @@
 ***
-ISurface is an interface class for creating surfaces. Please note PapaGo does no come with a standard way of creating windows and is thus the developers responsibility. The examples shown here are for Win32 windows.
+ISurface is an interface class for creating surfaces. Please note PapaGo does not come with a standard way of creating windows and is thus the developers responsibility. The examples shown here are for Win32 windows.
 
 ## Methods
 | Methods  | Description |
