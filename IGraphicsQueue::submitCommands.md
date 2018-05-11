@@ -1,4 +1,7 @@
-`void IGraphicsQueue::submitCommands(const std::vector<std::reference_wrapper<ICommandBuffer>>& commands)`
+```C++
+void IGraphicsQueue::submitCommands(
+  const std::vector<std::reference_wrapper<ICommandBuffer>>& commands)
+```
 
 Parameter | Type | Description
 ---|---|---
