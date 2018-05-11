@@ -6,7 +6,7 @@ ISurface is an interface class for creating surfaces. Please note PapaGo does no
 | ------------- | ------------- |
 | [[getWidth\|ISurface/getWidth]] | Returns the width of the surface |
 | [[getHeight\|ISurface/getHeight]] | Returns the height of the surface |
-| [[createWin32Surface\|ISurface/createWin32Surface]] | Creates a Window surface alongside with a handle. Despite the name of the method it can be used to make other types of windows than Win32. |
+| [[createWin32Surface\|ISurface/createWin32Surface]] | Creates a Surface alongside with a handle. Despite the name of the method it can be used to make other types of windows than Win32. |
 
 ```c++
 #include "isurface.hpp"
