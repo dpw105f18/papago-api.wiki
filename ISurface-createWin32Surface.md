@@ -6,3 +6,12 @@ unique_ptr\<ISurface\>  createWin32Surface(size_t, size_t, HWND)
 | size_t | specifies the width of the surface.|
 | size_t | specifies the height of the surface.|
 | HWND | is a handle to the window, the window is intended to be used for presenting rendered images|
+
+```c++
+#include "isurface.hpp"
+
+int main()
+{
+   auto hwnd = someMethodForWindowHandleSetup();
+   auto surface = ISurface::createWin32Surface(800, 600, hwnd);
+}
