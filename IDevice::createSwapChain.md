@@ -10,7 +10,23 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 
 | Parameter | Description |
 | ------------- | ------------- |
-| format               | specifies in which format the framebuffers in the swapchain will be contained.|
+| format               | specifies the format of color buffers contained within the swapchain.|
+| framebufferCount     | specifies how many framebuffers the swapchain will contain.|
+| preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
+
+
+std::unique_ptr<ISwapchain> createSwapChain(Format colorFormat, Format depthStencilFormat, size_t framebufferCount, PresentMode
+
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
+
+| Parameter | Description |
+| ------------- | ------------- |
+| colorFormat          | specifies the format of color buffers contained within the swapchain.|
+| depthStencilFormat   | specifies the format of depth/stencil buffers contained within the swapchain.|
 | framebufferCount     | specifies how many framebuffers the swapchain will contain.|
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
