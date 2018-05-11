@@ -1,5 +1,6 @@
-***
-class desc.
+defined in header `"parser.hpp"`
+
+
 
 ## Methods
 | Methods  | Description |
