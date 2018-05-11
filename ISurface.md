@@ -25,12 +25,12 @@ int main()
    auto surfaceHeight = surface->getHeight();
 }
 
+//Non api-related method, only an example of how to create a window.
 HWND StartWindow(size_t width, size_t height)
 {
 	auto hInstance = GetModuleHandle(nullptr);
 	auto windowName = L"test window name";
 	auto windowClassName = L"testWindowClassName";
-
 
 	WNDCLASSEX wc = {};
 	wc.cbSize = sizeof(WNDCLASSEX);
@@ -50,7 +50,6 @@ HWND StartWindow(size_t width, size_t height)
 
 	HWND hwnd;
 	try {
-
 		hwnd = CreateWindowEx(0,
 			windowClassName,
 			windowName,
@@ -62,7 +61,6 @@ HWND StartWindow(size_t width, size_t height)
 
 		if (!hwnd) throw std::runtime_error("Could not create window");
 
-		//if everything went well, show the window.
 		ShowWindow(hwnd, true);
 		UpdateWindow(hwnd);
 
