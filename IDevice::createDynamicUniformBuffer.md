@@ -1,4 +1,4 @@
-unique_ptr\<IBufferResource\> createDynamicUniformBuffer(size_t object_size, int object_count)
+unique_ptr\<IDynamicBufferResource\> createDynamicUniformBuffer(size_t object_size, int object_count)
 
 | Parameter | Description |
 | ------------- | ------------- |
