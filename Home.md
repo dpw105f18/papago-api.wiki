@@ -9,6 +9,8 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
 ## Classes
 * [[IDevice|IDevice]]
 * [[IBufferResource|IBufferResource]]
+* [[IDynamicBufferResource|IDynamicBufferResource]]
+* [[IImageResource|IImageResource]]
 * [[ICommandBuffer|ICommandBuffer]]
 * [[IImageResource|IImageResource]]
 * [[IGraphicsQueue|IGraphicsQueue]]
