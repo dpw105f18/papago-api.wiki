@@ -8,21 +8,28 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
 
 ## Classes
 * [[IDevice|IDevice]]
-* [[IBufferResource|IBufferResource]]
-* [[IDynamicBufferResource|IDynamicBufferResource]]
-* [[IImageResource|IImageResource]]
-* [[ICommandBuffer|ICommandBuffer]]
-* [[IImageResource|IImageResource]]
-* [[IGraphicsQueue|IGraphicsQueue]]
-* [[IRecordingCommandBuffer|IRecordingCommandBuffer]]
-* [[IRenderPass|IRenderPass]]
-* [[ISampler|ISampler]]
-* [[IShader|IShader]]
-* [[IShaderProgram|IShaderProgram]]
 * [[ISurface|ISurface]]
-* [[ISwapChain|ISwapChain]]
-* [[Parser|Parser]]
 
+* Resources
+  * [[IBufferResource|IBufferResource]]
+  * [[IDynamicBufferResource|IDynamicBufferResource]]
+  * [[IImageResource|IImageResource]]
+  * [[ISampler|ISampler]]
+  * [[ISwapChain|ISwapChain]]
+
+* Command Submission
+  * [[ICommandBuffer|ICommandBuffer]]
+  * [[IRecordingCommandBuffer|IRecordingCommandBuffer]]
+  * [[ISubommandBuffer|ISubCommandBuffer]]
+  * [[ISubRecordingCommandBuffer|ISubRecordingCommandBuffer]]
+  * [[IGraphicsQueue|IGraphicsQueue]]
+  * [[IRenderPass|IRenderPass]]
+
+* Shader Management
+  * [[Parser|Parser]]
+  * [[IShader|IShader]]
+  * [[IShaderProgram|IShaderProgram]]
+  
 ## Examples
 * [[Shadow Mapping|Shadow Mapping]] (Not yet implemented)
 
