@@ -18,6 +18,11 @@ int main()
 {
    auto hwnd = StartWindow(800, 600);
    auto surface = ISurface::createWin32Surface(800, 600, hwnd);
+
+   //surfaceWidth is set to 800
+   auto surfaceWidth = surface->getWidth();
+   //surfaceHeight is set to 600
+   auto surfaceHeight = surface->getHeight();
 }
 
 HWND StartWindow(size_t width, size_t height)
