@@ -1,4 +1,4 @@
-IDevice is an interface which grants use of a GPU on a given computer. It is used for creaing Vertex, Index, Uniform and Command buffers, Textures, texture Samplers, Graphicsqueues and Renderpasses.
+IDevice is an interface which grants use of a GPU on a given computer. It is used for creating all other API objects, which require data to be allocated on the GPU. 
 
 It has the following functions available to developers:
 ## Methods
@@ -11,6 +11,7 @@ It has the following functions available to developers:
 | [[createTextureSamplerD1-3\|IDevice::createTextureSamplerD]] | Creates a 1, 2 or 3 dimensional texture sampler |
 | [[createTexture2D\|IDevice::createTexture2D]] | Creates a 2 dimensional texture |
 | [[createCommandBuffer\|IDevice::createCommandBuffer]] | Creates a commandbuffer |
+| [[createSubCommandBuffer\|IDevice::createSubCommandBuffer]] | Creates a sub-commandbuffer |
 | [[createShaderProgram\|IDevice::createShaderProgram]] | Creates a shader program |
 | [[createRenderPass\|IDevice::createRenderPass]] | Creates a renderpass |
 | [[createGraphicsQueue\|IDevice::createGraphicsQueue]] | Creates a graphicsqueue |
