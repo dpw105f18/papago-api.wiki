@@ -3,7 +3,7 @@ unique_ptr\<IBufferResource\> createIndexBuffer\<uint32_t\>(vector\<uint32_t\> i
 
 | Parameter | Description |
 | ------------- | ------------- |
-| index_data | index_data is a vector which must consist of uint32 data type. Vertex_data data is turned into a buffer resource and then uploaded to the GPU. |
+| index_data | index_data is a vector which must consist of uint32_t data type. Its contents are uploaded to the GPU as an index buffer. |
 
 Exception | Error Code | Description
 ---|---|---
