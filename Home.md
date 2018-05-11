@@ -17,7 +17,7 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
   * [[ISampler|ISampler]]
   * [[ISwapChain|ISwapChain]]
 
-* Command Submission
+* Command Submission and Execution
   * [[ICommandBuffer|ICommandBuffer]]
   * [[IRecordingCommandBuffer|IRecordingCommandBuffer]]
   * [[ISubommandBuffer|ISubCommandBuffer]]
