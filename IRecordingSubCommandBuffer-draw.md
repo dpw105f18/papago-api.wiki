@@ -1,9 +1,10 @@
 ## EXAMPLE
-IRecordingSubCommandBuffer& draw(size_t vertexCount, size_t instanceCount, size_t firstVertex, size_t firstInstance)
+```c++
+setDynamicIndex(const std::string & uniformName, size_t index)
+```
 
 | Parameter | Description |
 | ------------- | ------------- |
-| vertexCount| The amount of vertices to draw |
-| instanceCount| The amount of instances to draw |
-| firstVertex| The index into the vertex buffer to the first vertex to draw |
-| firstInstance| The instance ID of the first instance to draw |
+| uniformName| The name of the uniform |
+| index| The index into the dynamic buffer bound on the current IRenderPass to the uniform with uniformName |
+
