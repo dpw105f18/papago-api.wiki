@@ -4,7 +4,8 @@ class desc.
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[setInput\|IRecordingCommandBuffer/setInput]] | Set verticies input |
-| [[setUniform\|IRecordingCommandBuffer/setUniform]] | Set uniform |
-| [[setIndexBuffer\|IRecordingCommandBuffer/setIndexBuffer]] | Set index buffer|
-| [[drawIndexed\|IRecordingCommandBuffer/drawIndexed]] | Start rendering |
+| [[execute\|IRecordingCommandBuffer::execute]] | Records the execution of ISubCommandBuffers |
+| [[clearColorBuffer\|IRecordingCommandBuffer::clearColorBuffer]] | Records clearing of the color buffer bound to the current render target |
+| [[clearDepthStencilBuffer\|IRecordingCommandBuffer::clearDepthStencilBuffer]] | Records the clearing of the combined depth and stencil buffer bound to the current render target.|
+| [[clearDepthBuffer\|IRecordingCommandBuffer::clearDepthBuffer]] | Records the clearing of the depth buffer of the bound render target. This buffer must be a depth-only buffer. |
+| [[clearStencilBuffer\|IRecordingCommandBuffer::clearStencilBuffer]] | Records the clearing of the stencil buffer of the bound render target. This buffer must be a stencil-only buffer. |
