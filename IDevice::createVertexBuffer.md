@@ -8,7 +8,7 @@ std::system_error|-2|out of device memory
 
 | Parameter | Description |
 | ------------- | ------------- |
-| vertex_data | vertex_data is a vector which may consist of any type of data. Its contents are uploaded to the GPU as a vertex buffer.
+| vertex_data | A vector which may consist of any type of data. Its contents are uploaded to the GPU as a vertex buffer.
 
 ```c++
 #include <vector>
