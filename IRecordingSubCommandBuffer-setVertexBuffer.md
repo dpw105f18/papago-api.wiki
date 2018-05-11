@@ -1,5 +1,5 @@
 ## EXAMPLE
-IRecordingCommandBuffer& setInput(IBufferResource&)
+IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource&)
 
 | Parameter | Description |
 | ------------- | ------------- |
