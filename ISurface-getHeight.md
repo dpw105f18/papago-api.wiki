@@ -1,4 +1,4 @@
-##Example
+## EXAMPLE
 
 size_t getHeight()
 
