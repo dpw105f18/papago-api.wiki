@@ -1,0 +1,1 @@
+IShader program is an interface for shaders
