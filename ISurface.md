@@ -10,9 +10,6 @@ ISurface is an interface class for creating surfaces. Please note PapaGo does no
 
 ```c++
 #include "isurface.hpp"
-#include "idevice.hpp"
-#include "api_enums.hpp"
-#include "iswapchain.hpp"
 
 int main()
 {
