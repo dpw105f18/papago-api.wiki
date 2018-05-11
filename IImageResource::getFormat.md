@@ -1,4 +1,6 @@
-## EXAMPLE
-Format getFormat()
+`Format ImageResource::getFormat()`
 
-Returns the format of how the image resource is stored in memory
+Use this function to get the format of an image after its creation.
+
+### Returns
+The format of the image
