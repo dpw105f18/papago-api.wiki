@@ -1,9 +1,9 @@
 `template<typename T> std::vector<T> IImageResource::download();`
 
-Copies the data from the buffer into a vector and returns the vector.
+Copies the data from the image into a vector and returns the vector.
 
 ### Return
-A std::vector filled with the data from the buffer formatted as type T
+A std::vector filled with the data from the buffer formatted in the same format as returned by `IImageResource::getFormat()`
 
 Exception | Error Code | Description
 ---|---|---
