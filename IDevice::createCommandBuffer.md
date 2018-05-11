@@ -1,6 +1,4 @@
 ## EXAMPLE
-unique_ptr\<ICommandBuffer\> createCommandBuffer (Usage usage)
+unique_ptr\<ICommandBuffer\> createCommandBuffer ()
 
-| Parameter | Description |
-| ------------- | ------------- |
-| usage | usage is an enum which specifies how the commandbuffer will be used by the GPU |
+
