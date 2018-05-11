@@ -1,5 +1,5 @@
 ```C++
-std::unique_ptr<IFragmentShader> compileVertexShader(
+std::unique_ptr<IFragmentShader> compileFragmentShader(
   const std::string& source, 
   const std::string& entryPoint)
 ```
