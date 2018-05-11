@@ -1,0 +1,1 @@
+IImageResource::download
