@@ -1,7 +1,11 @@
-## EXAMPLE
-unique_ptr\<IFragmentShader\> compileVertexShader(const string& source, const string& entryPoint)
+```C++
+std::unique_ptr<IFragmentShader> compileVertexShader(
+  const std::string& source, 
+  const std::string& entryPoint)
+```
+This function takes in the source code for a fragment shader in GLSL and compiles it into SPIR-V byte code, while also reading the bindings and includes them in the IFragmentShader object, which is later used by the RenderPass.
 
-| Parameter | Description |
+| Parameter     | Description   |
 | ------------- | ------------- |
-| source | filepath to the file which contains the fragment shader source code |
-| entryPoint | entry function name in the fragment shader program |
+| source        | the fragment shaders source code in GLSL |
+| entryPoint    | entry function name in the fragment shader program |
