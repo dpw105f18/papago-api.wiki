@@ -1,5 +1,5 @@
 ## EXAMPLE
-unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode)
+unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode);
 
 Exception | Error Code | Description
 ---|---|---
@@ -15,7 +15,7 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
 
-std::unique_ptr<ISwapchain> createSwapChain(Format colorFormat, Format depthStencilFormat, size_t framebufferCount, PresentMode
+std::unique_ptr<ISwapchain> createSwapChain(Format colorFormat, Format depthStencilFormat, size_t framebufferCount, PresentMode prefferedPresentMode);
 
 Exception | Error Code | Description
 ---|---|---
