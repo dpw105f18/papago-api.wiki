@@ -2,15 +2,19 @@ defined in header `"igraphics_queue.hpp"`
 
 `class IGraphicsQueue;`
 
-IGraphicsQueue is an interface to the queue used by the GPU to render to the attached surface.
+IGraphicsQueue is an interface to the queue used by the GPU.
+To execute the commands stored in an ICommandBuffer, it must be submitted for execution on the queue.
+
 
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[getNextFrameIndex\|IGraphicsQueue::getNextFrameIndex]] | get the index of the next frame |
-| [[wait\|IGraphicsQueue::wait]] | wait until all enqueued commands have completed |
-| [[present\|IGraphicsQueue::present]] | present the current framebuffer |
 | [[submitCommands\|IGraphicsQueue::submitCommands]] | submit commands to the graphics queue and execute them |
+| [[present\|IGraphicsQueue::present]] | present the current framebuffer |
+| [[getLastRenderedImage\|IGraphicsQueue::getLastRenderedImage]] | get access to the color buffer rendered to last|
+| [[getLastRenderedDepthBuffer\|IGraphicsQueue::getLastRenderedDepthBuffer]] | get access to the depth buffer rendered to last|
+
+
 
 ```C++
 #include <vector>
