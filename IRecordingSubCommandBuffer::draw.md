@@ -1,6 +1,7 @@
 ## EXAMPLE
+```c++
 IRecordingSubCommandBuffer& draw(size_t vertexCount, size_t instanceCount, size_t firstVertex, size_t firstInstance)
-
+```
 | Parameter | Description |
 | ------------- | ------------- |
 | vertexCount| The amount of vertices to draw |
