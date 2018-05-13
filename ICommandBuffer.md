@@ -5,4 +5,4 @@ This is the only way to record commands into a IRecordingCommandBuffer.
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[record\|ICommandBuffer::record]] | uploads a buffer on to the GPU |
+| [[record\|ICommandBuffer::record]] | Records commands into a IRecordingCommandBuffer|
