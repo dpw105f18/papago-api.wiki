@@ -1,6 +1,7 @@
 ## EXAMPLE
+```c++
 IRecordingCommandBuffer& clearDepthStencilBuffer(float depth, uint32_t stencil)
-
+```
 | Parameter | Description |
 | ------------- | ------------- |
 | depth | Clear value of bound depth buffer |
