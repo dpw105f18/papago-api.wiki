@@ -1,5 +1,5 @@
 ***
-Objects of this class are used to record GPU commands into a IRecordingCommandBuffer object.
+Objects of this class are used to set a render target and record GPU commands into a IRecordingCommandBuffer object.
 This is the only way to record commands into a IRecordingCommandBuffer.
 
 ## Methods
