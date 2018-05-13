@@ -1,4 +1,6 @@
-## EXAMPLES
+This method allows resources to be bound to slots in the shaders, which are part of the render state, by name alone.
+
+## Method overloads
 virtual void bindResource(const std::string& name, IImageResource&, ISampler&) = 0;
 
 ### Binding a regular buffer
