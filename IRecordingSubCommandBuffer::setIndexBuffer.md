@@ -1,3 +1,7 @@
-##Example 
-
-IRecordingSubCommandBuffer& setIndexBuffer(IBufferResource&)
+## EXAMPLE
+```c++
+IRecordingSubCommandBuffer& setIndexBuffer(IBufferResource& indexBuffer)
+```
+| Parameter | Description |
+| ------------- | ------------- |
+| IBufferResource& indexBuffer| Index buffer to bind to state |
