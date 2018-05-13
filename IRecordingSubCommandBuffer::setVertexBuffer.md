@@ -1,6 +1,7 @@
 ## EXAMPLE
-IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource&)
-
+```c++
+IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource& indexBuffer)
+```
 | Parameter | Description |
 | ------------- | ------------- |
-| IBufferResource& | |
+| IBufferResource& indexBuffer| Index buffer to bind to state |
