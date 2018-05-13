@@ -1,0 +1,9 @@
+***
+Objects of this class are used to record GPU commands into a IRecordingSubCommandBuffer object.
+This is the only way to record commands into a ISubRecordingCommandBuffer.
+This type of command buffer cannot be executed directly on a queue, instead it is executed as part of an ICommandBuffer. 
+
+## Methods
+| Methods  | Description |
+| ------------- | ------------- |
+| [[record\|ISubCommandBuffer::record]] | Records commands into a IRecordingSubCommandBuffer|
