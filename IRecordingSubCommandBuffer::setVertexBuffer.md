@@ -1,7 +1,7 @@
 ## EXAMPLE
 ```c++
-IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource& indexBuffer)
+IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource& vertexBuffer)
 ```
 | Parameter | Description |
 | ------------- | ------------- |
-| IBufferResource& indexBuffer| Index buffer to bind to state |
+| IBufferResource& vertexBuffer| Vertex buffer to bind to state |
