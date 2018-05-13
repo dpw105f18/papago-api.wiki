@@ -2,6 +2,9 @@
 Objects of this class contain GPU commands, which are used to render images to on-screen and off-screen image buffers.
 These objects cannot be recorded to directly, but need to be filled with commands through an ICommandBuffer object.
 
+The commands recorded are mainly used to wipe the buffers. 
+Actual draw calls are made by ISubCommandBuffers executed on the object.
+
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
