@@ -1,3 +1,4 @@
+## download data from a buffer resource on the GPU
 ```c++
 template<typename T> vector<T> download()
 ```
