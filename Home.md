@@ -31,6 +31,6 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
   * [[IShaderProgram|IShaderProgram]]
   
 ## Examples
-* [[Shadow Mapping|Shadow Mapping]] (Not yet implemented)
+* [[Shadow Mapping|Shadow Mapping]] (Not yet implemented) [severly outdated]
 
 
