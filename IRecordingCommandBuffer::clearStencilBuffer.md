@@ -1,4 +1,4 @@
-## EXAMPLE
+## Clear stencil buffer
 ```c++
 IRecordingCommandBuffer& clearStencilBuffer(uint32_t value)
 ```
