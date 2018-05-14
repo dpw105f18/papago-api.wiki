@@ -1,14 +1,14 @@
 ## Create a 1 dimensional texture sampler 
 ```c++
-unique_ptr\<ISampler\> createTextureSampler1D(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
+unique_ptr<ISampler> createTextureSampler1D(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
 ```
 ## Create a 2 dimensional texture sampler
 ```c++
-unique_ptr\<ISampler\> createTextureSampler2D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
+unique_ptr<ISampler> createTextureSampler2D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
 ```
 ## Create a 3 dimensional texture sampler
 ```c++
-unique_ptr\<ISampler\> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
+unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
 ```
 
 | Parameter | Description |
