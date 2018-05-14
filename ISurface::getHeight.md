@@ -1,7 +1,9 @@
-## EXAMPLE
-
+## Get height of surface
+```c++
 size_t getHeight()
+```
 
+## Example 
 ```c++
 #include "isurface.hpp"
 
