@@ -5,7 +5,7 @@ unique_ptr<IBufferResource> createIndexBuffer(vector<T> index_data)
 
 | Parameter | Description |
 | ------------- | ------------- |
-| index_data | A vector which can consist of any data type. Its contents are uploaded to the GPU as an index buffer. |
+| index_data | A vector which can consist of T elements, where T can be uint_16 or uint_32. Its contents are uploaded to the GPU as an index buffer. |
 
 Exception | Error Code | Description
 ---|---|---
