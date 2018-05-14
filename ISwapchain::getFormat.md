@@ -1,7 +1,12 @@
+## Get the format of the Swapchain
+
+```c++
 uint32_t getFormat()
+```
 
 returns the format the swapchain was given during its creation.
 
+## Exaample
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
