@@ -1,5 +1,5 @@
 ## Get last depth buffer written to by commands executed on queue
 
 ```c++
-IImageResource& getLastRenderedImage()
+IImageResource& getLastRenderedDepthBuffer()
 ```
