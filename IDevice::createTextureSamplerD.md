@@ -30,14 +30,15 @@ unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, 
 | modeV| Wrapmode on V axis |
 | modeW| Wrapmode on W axis |
 
-##Exceptions
+## Exceptions
+
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 std::system_error|-10|too many objects
 
-##Example with all samplers
+## Example with all samplers
 ```c++
 #include <vector>
 #include "idevice.hpp"
