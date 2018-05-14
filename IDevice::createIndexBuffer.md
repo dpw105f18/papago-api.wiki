@@ -1,11 +1,11 @@
 ## Create an index buffer
 ```c++
-unique_ptr<IBufferResource> createIndexBuffer<uint32_t>(vector<uint32_t> index_data)
+unique_ptr<IBufferResource> createIndexBuffer(vector<T> index_data)
 ```
 
 | Parameter | Description |
 | ------------- | ------------- |
-| index_data | A vector which must consist of uint32_t data type. Its contents are uploaded to the GPU as an index buffer. |
+| index_data | A vector which can consist of any data type. Its contents are uploaded to the GPU as an index buffer. |
 
 Exception | Error Code | Description
 ---|---|---
