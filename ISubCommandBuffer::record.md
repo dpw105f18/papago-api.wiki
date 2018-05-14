@@ -1,6 +1,4 @@
-## EXAMPLES
-
-### Rendering to image in swapchain
+## Rendering to image
 ```c++
 void record(IRenderPass& renderpass, std::function<void(IRecordingSubCommandBuffer&)> func)
 ```
