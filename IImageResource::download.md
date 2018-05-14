@@ -1,10 +1,15 @@
-`template<typename T> std::vector<T> IImageResource::download();`
+## Download image resource
 
+```c++
+template<typename T> vector<T> IImageResource::download();
+```
 Copies the data from the image into a vector and returns the vector.
 
 ### Return
-A std::vector filled with the data from the buffer formatted in the same format as returned by `IImageResource::getFormat()`
+A vector filled with the data from the buffer formatted in the same format as returned by `IImageResource::getFormat()`
 
+
+## Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
