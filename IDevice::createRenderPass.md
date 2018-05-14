@@ -1,8 +1,9 @@
 ## EXAMPLE
+```c++
 unique_ptr\<IShaderProgram\> createRenderPass (IShaderProgram & program, uint32_t width, uint32_t height, Format colorFormat)
 
 unique_ptr\<IShaderProgram\> createRenderPass (IShaderProgram & program, uint32_t width, uint32_t height, Format colorFormat, Format depthFormat)
-
+```
 | Parameter | Description |
 | ------------- | ------------- |
 | program | contains all shaders that are to be used in this renderpass |
