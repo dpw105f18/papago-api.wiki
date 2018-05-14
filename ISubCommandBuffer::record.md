@@ -1,4 +1,4 @@
-## Rendering to image
+## Record commands for rendering to image
 ```c++
 void record(IRenderPass& renderpass, std::function<void(IRecordingSubCommandBuffer&)> func)
 ```
