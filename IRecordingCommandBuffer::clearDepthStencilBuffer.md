@@ -1,4 +1,4 @@
-## EXAMPLE
+## Clear the combined depth/stencil buffer
 ```c++
 IRecordingCommandBuffer& clearDepthStencilBuffer(float depth, uint32_t stencil)
 ```
