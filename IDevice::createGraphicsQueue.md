@@ -1,17 +1,20 @@
-## EXAMPLE
-unique_ptr\<IGraphicsQueue\> createGraphicsQueue(ISwapchain& swapChain)
+## Create a graphicsqueue
+```c++
+unique_ptr<IGraphicsQueue> createGraphicsQueue(ISwapchain& swapChain)
+```
 
 | Parameter | Description |
 | ------------- | ------------- |
-| swapChain | swapchain is used to associate it with a graphicsqueue. |
+| swapChain | used to associate it with a graphicsqueue. |
 
+## Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 
-
+## Example
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
