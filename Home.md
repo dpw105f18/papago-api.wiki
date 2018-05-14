@@ -21,7 +21,7 @@ We are building an API on top of Vulkan to rival OpenGL, while still keeping tha
   * [[ICommandBuffer|ICommandBuffer]]
   * [[IRecordingCommandBuffer|IRecordingCommandBuffer]]
   * [[ISubommandBuffer|ISubCommandBuffer]]
-  * [[ISubRecordingCommandBuffer|ISubRecordingCommandBuffer]]
+  * [[IRecordingSubCommandBuffer|IRecordingSubCommandBuffer]]
   * [[IGraphicsQueue|IGraphicsQueue]]
   * [[IRenderPass|IRenderPass]]
 
