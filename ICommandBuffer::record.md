@@ -19,7 +19,7 @@ void record(IRenderPass& renderpass, IImageResource& target, std::function<void(
 | ------------- | ------------- |
 | renderpass| Renderpass  describing render state|
 | target|  Color buffer to draw to |
-| func| Lambda expression to record commands. Please see IRecordingCommandBuffer |
+| func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
 
 ### Rendering to individual color and depth buffers
 ```c++
@@ -31,4 +31,4 @@ void record(IRenderPass&, IImageResource& color, IImageResource& depth, std::fun
 | renderpass| Renderpass  describing render state|
 | color|  Color buffer to draw to |
 | depth| Depth buffer to draw to |
-| func| Lambda expression to record commands. Please see IRecordingCommandBuffer |
+| func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
