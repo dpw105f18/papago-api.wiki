@@ -8,7 +8,7 @@ void record(IRenderPass& renderpass, ISwapchain& swaphain, std::function<void(IR
 | ------------- | ------------- |
 | renderpass| Renderpass  describing render state|
 | swapchain|  Swapchain to draw to |
-| func| Lambda expression to record commands. Please see IRecordingCommandBuffer |
+| func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
 
 ### Rendering to individual color buffers
 ```c++
