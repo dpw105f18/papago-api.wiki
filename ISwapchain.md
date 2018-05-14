@@ -4,8 +4,8 @@ Interface for the SwapChain class. It provides getters for Swapchain objects.
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
-| [[getWidth\|ISwapchain/getWidth]] | Returns the width of the swapchain |
-| [[getHeight\|ISwapchain/getHeight]] | Returns the height of the swapchain |
+| [[getWidth\|ISwapchain::getWidth]] | Returns the width of the swapchain |
+| [[getHeight\|ISwapchain::getHeight]] | Returns the height of the swapchain |
 | [[getFormat\|ISwapchain::getFormat]] | Returns the format of the swapchain |
 
 ## Enums
