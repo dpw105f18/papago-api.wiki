@@ -2,10 +2,21 @@
 ```c++
 unique_ptr<ISampler> createTextureSampler1D(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
 ```
+| Parameter | Description |
+| ------------- | ------------- |
+| magFilter| Magnification filter |
+| minFilter| Minification filter |
+| modeU | Wrapmode on U axis | 
 ## Create a 2 dimensional texture sampler
 ```c++
 unique_ptr<ISampler> createTextureSampler2D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
 ```
+| Parameter | Description |
+| ------------- | ------------- |
+| magFilter| Magnification filter |
+| minFilter| Minification filter |
+| modeU| Wrapmode on U axis |
+| modeV| Wrapmode on V axis |
 ## Create a 3 dimensional texture sampler
 ```c++
 unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
@@ -13,11 +24,11 @@ unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, 
 
 | Parameter | Description |
 | ------------- | ------------- |
-| magFilter| fill me |
-| minFilter| fill me |
-| modeU| fill me |
-| modeV| fill me |
-| modeW| fill me|
+| magFilter| Magnification filter |
+| minFilter| Minification filter |
+| modeU| Wrapmode on U axis |
+| modeV| Wrapmode on V axis |
+| modeW| Wrapmode on W axis |
 
 Exception | Error Code | Description
 ---|---|---
