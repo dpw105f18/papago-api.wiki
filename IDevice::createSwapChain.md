@@ -1,4 +1,4 @@
-## EXAMPLE
+## Swapchain with only colour buffer
 unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode);
 
 Exception | Error Code | Description
@@ -14,7 +14,7 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 | framebufferCount     | specifies how many framebuffers the swapchain will contain.|
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
-
+## Swapchain with colour buffer and depth/stencil buffer
 std::unique_ptr<ISwapchain> createSwapChain(Format colorFormat, Format depthStencilFormat, size_t framebufferCount, PresentMode prefferedPresentMode);
 
 Exception | Error Code | Description
@@ -30,7 +30,7 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 | framebufferCount     | specifies how many framebuffers the swapchain will contain.|
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
-Example of createSwapchain
+## Example of createSwapchain
 
 ```c++
 #include "isurface.hpp"
