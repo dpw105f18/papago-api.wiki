@@ -1,4 +1,7 @@
-`bool IBufferResource::inUse()`
+## Check if the resource currently being used by the GPU
+```c++
+bool IBufferResource::inUse()
+```
 
 Checks whether the buffer is currently in use by the GPU.
 This should be called before uploading data to the buffer to make sure not to corrupt the data in the buffer while the GPU is using it.
@@ -8,6 +11,7 @@ A buffer is considered 'in use' when it is used in a render pass and that render
 ### Return
 true if the resource is currently in use; otherwise, false
 
+## Exceptions
 Exception Type | Error Code | Description
 ---|---|---
 std::system_error|-1| out of host memory
