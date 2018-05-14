@@ -1,4 +1,4 @@
-## EXAMPLE
+## Record draw call using no index buffer
 ```c++
 IRecordingSubCommandBuffer& draw(size_t vertexCount, size_t instanceCount, size_t firstVertex, size_t firstInstance)
 ```
