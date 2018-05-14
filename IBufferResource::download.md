@@ -1,10 +1,12 @@
-`template<typename T> std::vector<T> download();`
-
+```c++
+template<typename T> vector<T> download()
+```
 Copies the data from the buffer into a vector and returns the vector.
 
 ### Return
 A std::vector filled with the data from the buffer formatted as type T
 
+## Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
