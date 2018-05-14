@@ -1,4 +1,4 @@
-## EXAMPLE
+## Set dynamic index of dynamic resource
 ```c++
 setDynamicIndex(const std::string & uniformName, size_t index)
 ```
