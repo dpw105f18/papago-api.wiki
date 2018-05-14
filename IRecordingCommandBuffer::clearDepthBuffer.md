@@ -1,4 +1,4 @@
-## EXAMPLE
+## Clear depth buffer
 ```c++
 IRecordingCommandBuffer& clearDepthBuffer(float value) 
 ```
