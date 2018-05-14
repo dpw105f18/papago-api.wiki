@@ -1,11 +1,14 @@
-`template<typename T> void IBufferResource::upload(const std::vector<T>& data);`
-
+## Upload data to buffer resource
+```c++
+template<typename T> void IBufferResource::upload(const vector<T>& data);
+```
 Copies the data from the vector into the buffer.
 
 | Parameter | Description |
 | ------------- | ------------- |
 | data | The data in the vector will be uploaded to the GPU |
 
+## Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
