@@ -1,2 +1,4 @@
-## EXAMPLE
-unique_ptr\<ISubCommandBuffer\> createSubCommandBuffer ()
+## Create a sub command buffer
+```c++
+unique_ptr<ISubCommandBuffer> createSubCommandBuffer ()
+```
