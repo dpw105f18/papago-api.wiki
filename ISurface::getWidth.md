@@ -1,5 +1,7 @@
-## EXAMPLE
+## Get width of surface
+```c++
 size_t getWidth()
+```
 
 ```c++
 #include "isurface.hpp"
