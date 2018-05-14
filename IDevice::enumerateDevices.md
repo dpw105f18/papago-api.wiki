@@ -1,5 +1,7 @@
-## EXAMPLE
-static std::vector<std::unique_ptr<IDevice>> enumerateDevices(ISurface& surface, const Features& features, const Extensions& extensions);
+## Search for a GPU on the system.
+```c++
+static vector<unique_ptr<IDevice>> enumerateDevices(ISurface& surface, const Features& features, const Extensions& extensions);
+```
 
 This method is used to return a collection of GPU devices on the system, which has certain features and extensions avaliable.
 
