@@ -1,4 +1,4 @@
-## Get the last depth buffer rendered to by queue
+## Get the last depth buffer rendered to by commands executed on queue
 
 ```c++
 IImageResource& getLastRenderedDepthBuffer()
