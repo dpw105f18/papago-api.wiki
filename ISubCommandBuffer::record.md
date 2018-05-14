@@ -7,4 +7,4 @@ void record(IRenderPass& renderpass, std::function<void(IRecordingSubCommandBuff
 | Parameter | Description |
 | ------------- | ------------- |
 | renderpass | Renderpass describing the render state.
-| func| Lambda expression to record commands. Please see IRecordingSubCommandBuffer |
+| func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
