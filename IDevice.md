@@ -11,7 +11,7 @@ It has the following functions available to developers:
 | [[createDynamicUniformBuffer\|IDevice::createDynamicUniformBuffer]] | Creates a dynamic uniform buffer |
 | [[createTextureSamplerD1-3\|IDevice::createTextureSamplerD]] | Creates a 1, 2 or 3 dimensional texture sampler |
 | [[createTexture2D\|IDevice::createTexture2D]] | Creates a 2-dimensional texture |
-| [[createDepthTexture2D\|IDevice::createTexture2D]] | Creates a 2-dimensional depth texture |
+| [[createDepthTexture2D\|IDevice::createDepthTexture2D]] | Creates a 2-dimensional depth texture |
 | [[createCommandBuffer\|IDevice::createCommandBuffer]] | Creates a commandbuffer |
 | [[createSubCommandBuffer\|IDevice::createSubCommandBuffer]] | Creates a sub-commandbuffer |
 | [[createShaderProgram\|IDevice::createShaderProgram]] | Creates a shader program |
