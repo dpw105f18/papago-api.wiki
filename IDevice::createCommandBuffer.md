@@ -1,4 +1,5 @@
-## EXAMPLE
-unique_ptr\<ICommandBuffer\> createCommandBuffer ()
-
+## Create a command buffer
+```c++
+unique_ptr<ICommandBuffer> createCommandBuffer ()
+```
 
