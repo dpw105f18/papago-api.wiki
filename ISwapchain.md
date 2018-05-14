@@ -1,4 +1,7 @@
-***
+defined in header `"iswapchain.hpp"`
+
+`class ISwapchain;`
+
 Interface for the SwapChain class. It provides getters for Swapchain objects.
 
 ## Methods
