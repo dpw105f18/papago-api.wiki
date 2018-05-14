@@ -1,5 +1,7 @@
-## EXAMPLE
-unique_ptr\<IImageResource\> createTexture2D (size_t width, size_t height, Format format)
+## Create a 2 dimensional texture
+```c++
+unique_ptr<IImageResource> createTexture2D (size_t width, size_t height, Format format)
+```
 
 | Parameter | Description |
 | ------------- | ------------- |
