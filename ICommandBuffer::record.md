@@ -1,6 +1,4 @@
-## EXAMPLES
-
-### Rendering to image in swapchain
+## Rendering to image in swapchain
 ```c++
 void record(IRenderPass& renderpass, ISwapchain& swaphain, std::function<void(IRecordingCommandBuffer&)> func)
 ```
@@ -10,7 +8,7 @@ void record(IRenderPass& renderpass, ISwapchain& swaphain, std::function<void(IR
 | swapchain|  Swapchain to draw to |
 | func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
 
-### Rendering to individual color buffers
+## Rendering to individual color buffers
 ```c++
 void record(IRenderPass& renderpass, IImageResource& target, std::function<void(IRecordingCommandBuffer&)> func)
 ```
@@ -21,7 +19,7 @@ void record(IRenderPass& renderpass, IImageResource& target, std::function<void(
 | target|  Color buffer to draw to |
 | func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
 
-### Rendering to individual color and depth buffers
+## Rendering to individual color and depth buffers
 ```c++
 void record(IRenderPass&, IImageResource& color, IImageResource& depth, std::function<void(IRecordingCommandBuffer&)>)
 ```
