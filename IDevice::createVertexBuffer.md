@@ -1,5 +1,7 @@
-## EXAMPLE
-unique_ptr\<IBufferResource\> createVertexBuffer(vector\<T\> vertex_data)
+## Create a vertex buffer
+```c++
+unique_ptr<IBufferResource> createVertexBuffer(vector<T> vertex_data)
+```
 
 Exception | Error Code | Description
 ---|---|---
