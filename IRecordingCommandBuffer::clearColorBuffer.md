@@ -1,6 +1,4 @@
-## EXAMPLE
-
-### Clear color as float
+## Clear color as float
 ```c++
 IRecordingCommandBuffer& clearColorBuffer(float red, float green, float blue, float alpha)
 ```
@@ -11,7 +9,7 @@ IRecordingCommandBuffer& clearColorBuffer(float red, float green, float blue, fl
 | blue | value of blue color channel |
 | alpha | value of alpha color channel |
 
-### Clear color as int32_t
+## Clear color as int32_t
 ```c++
 IRecordingCommandBuffer& clearColorBuffer(int32_t red, int32_t green, int32_t blue, int32_t alpha)
 ```
@@ -23,7 +21,7 @@ IRecordingCommandBuffer& clearColorBuffer(int32_t red, int32_t green, int32_t bl
 | alpha | value of alpha color channel |
 
 
-### Clear color as uint32_t
+## Clear color as uint32_t
 ```c++
 IRecordingCommandBuffer& clearColorBuffer(uint32_t red, uint32_t green, uint32_t blue, uint32_t alpha)
 ```
