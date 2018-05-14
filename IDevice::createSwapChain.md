@@ -1,6 +1,7 @@
 ## Swapchain with only colour buffer
-unique_ptr\<ISwapchain\> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode);
-
+```c++
+unique_ptr<ISwapchain> createSwapChain(Format format, size_t framebufferCount, PresentMode prefferedPresentMode);
+```
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
@@ -15,8 +16,9 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 | preferredPresentMode | is an Enum which specifies the PresentMode to be used.|
 
 ## Swapchain with colour buffer and depth/stencil buffer
+```c++
 std::unique_ptr<ISwapchain> createSwapChain(Format colorFormat, Format depthStencilFormat, size_t framebufferCount, PresentMode prefferedPresentMode);
-
+```
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
