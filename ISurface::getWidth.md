@@ -3,6 +3,7 @@
 size_t getWidth()
 ```
 
+## Example
 ```c++
 #include "isurface.hpp"
 
