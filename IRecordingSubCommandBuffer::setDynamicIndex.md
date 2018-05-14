@@ -1,4 +1,4 @@
-## EXAMPLE
+## Record the update of index into dynamic buffer resource
 ```c++
 setDynamicIndex(const std::string & uniformName, size_t index)
 ```
