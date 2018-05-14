@@ -1,6 +1,6 @@
-## EXAMPLE
+## Record subcommand buffers for execution
 ```c++
-IRecordingCommandBuffer& execute(std::vector<std::unique_ptr<ISubCommandBuffer>>& subCommands)
+IRecordingCommandBuffer& execute(vector<unique_ptr<ISubCommandBuffer>>& subCommands)
 ```
 
 This method is used to record the commands of a collection of ISubCommandBuffers.
