@@ -1,3 +1,4 @@
+## Submit commands to queue through command buffers
 ```C++
 void IGraphicsQueue::submitCommands(
   const std::vector<std::reference_wrapper<ICommandBuffer>>& commands)
@@ -10,6 +11,7 @@ commands | const std::vector<std::reference_wrapper\<ICommandBuffer\>>& | A coll
 Submits a collection of commandbuffers to the queue to be executed. 
 These commandbuffers must have been recorded before submitting or the behaviour is undefined.
 
+## Exceptions
 Exception Type | Error Code | Description
 ---|---|---
 std::system_error | -1 | out of host memory
