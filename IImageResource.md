@@ -2,7 +2,7 @@ defined in header `"iimagerresource.hpp"`
 
 `class IImageResource;`
 
-IImageResource is an interface to image data that is located in the GPU.
+IImageResource is an interface to image data that is located in the GPU. Objects of this class can be used to represent both on and off screen color and depth buffers.
 
 ## Methods
 | Methods  | Description |
