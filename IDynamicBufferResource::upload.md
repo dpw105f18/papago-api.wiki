@@ -4,6 +4,7 @@
 
 Copies the data from a vector into the entire buffer.
 
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | data | The data in the vector will be uploaded to the GPU |
@@ -14,6 +15,7 @@ Copies the data from a vector into the entire buffer.
 
 Copies the data into a specific index of the buffer.
 
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | data | The data to be uploaded to the GPU |
