@@ -2,7 +2,7 @@ defined in header `"isurface.hpp"`
 
 `class ISurface;`
 
-ISurface is an interface class for creating surfaces. Please note PapaGo does not come with a standard way of creating windows and is thus the developers responsibility. The examples shown here are for Win32 windows.
+ISurface is an interface class for creating surfaces. The API does not support window creation, which means that the developers must create a window first and then make a surface with it. At the moment we only support surface creation with Win32 windows.
 
 ## Methods
 | Methods  | Description |
