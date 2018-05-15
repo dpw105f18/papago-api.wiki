@@ -4,7 +4,7 @@ IRecordingSubCommandBuffer& setVertexBuffer(IBufferResource& vertexBuffer)
 ```
 
 ### Returns
-Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+Returns a reference to the IRecordingSubCommandBuffer, which the method was called on.
 
 ### Parameters
 | Parameter | Description |
