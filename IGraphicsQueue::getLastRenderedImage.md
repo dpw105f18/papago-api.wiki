@@ -5,4 +5,4 @@ IImageResource& getLastRenderedImage()
 ```
 
 ### Returns
-Returns IImageResourc reference containing the last color buffer rendered
+Returns IImageResource reference containing the last color buffer rendered
