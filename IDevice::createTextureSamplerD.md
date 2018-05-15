@@ -2,26 +2,55 @@
 ```c++
 unique_ptr<ISampler> createTextureSampler1D(Filter magFilter, Filter minFilter, TextureWrapMode modeU)
 ```
+
+### Returns 
+Returns a unique pointer to an ISampler representing a 1 dimensional texture sampler
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | magFilter| Magnification filter |
 | minFilter| Minification filter |
 | modeU | Wrapmode on U axis | 
+
+### Exceptions
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+std::system_error|-10|too many objects
+
 ## Create a 2 dimensional texture sampler
 ```c++
 unique_ptr<ISampler> createTextureSampler2D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV)
 ```
+
+### Returns 
+Returns a unique pointer to an ISampler representing a 2 dimensional texture sampler
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | magFilter| Magnification filter |
 | minFilter| Minification filter |
 | modeU| Wrapmode on U axis |
 | modeV| Wrapmode on V axis |
+
+### Exceptions
+Exception | Error Code | Description
+---|---|---
+std::system_error|-1|out of host memory
+std::system_error|-2|out of device memory
+std::system_error|-10|too many objects
+
 ## Create a 3 dimensional texture sampler
 ```c++
 unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
 ```
+### Returns 
+Returns a unique pointer to an ISampler representing a 3 dimensional texture sampler
 
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | magFilter| Magnification filter |
@@ -30,8 +59,7 @@ unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, 
 | modeV| Wrapmode on V axis |
 | modeW| Wrapmode on W axis |
 
-## Exceptions
-
+### Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
