@@ -1,17 +1,24 @@
 ## Create a vertex buffer
 ```c++
-unique_ptr<IBufferResource> createVertexBuffer(vector<T> vertex_data)
+template<typename T> unique_ptr<IBufferResource> createVertexBuffer(vector<T> vertex_data)
 ```
 
+### Returns
+Returns a unique pointer to an IBufferResource containing a vertex buffer
+
+### Parameters
+| Parameter | Description |
+| ------------- | ------------- |
+| vertex_data | A vector which may consist of any type of data. Its contents are uploaded to the GPU as a vertex buffer.
+
+### Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 
-| Parameter | Description |
-| ------------- | ------------- |
-| vertex_data | A vector which may consist of any type of data. Its contents are uploaded to the GPU as a vertex buffer.
 
+## Example of createVertexBuffer
 ```c++
 #include <vector>
 #include "idevice.hpp"
