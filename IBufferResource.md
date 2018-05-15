@@ -2,7 +2,7 @@ defined in header `"ibufferresource.hpp"`
 
 `class IBufferResource;`
 
-IBufferResource is an interface to a buffer of data in the GPU.
+IBufferResource is an interface to a buffer of data on the GPU.
 This class is used to create both index and vertex buffers, but also static uniform buffers, which are bound to shaders. 
 
 ## Methods
