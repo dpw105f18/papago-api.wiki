@@ -3,6 +3,10 @@
 unique_ptr<IGraphicsQueue> createGraphicsQueue(ISwapchain& swapChain)
 ```
 
+### Returns
+Returns a unique pointer to an IGraphicsQueue.
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | swapChain | used to associate it with a graphicsqueue. |
@@ -14,7 +18,7 @@ std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 
-## Example
+## Example of createGraphicsQueue
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
