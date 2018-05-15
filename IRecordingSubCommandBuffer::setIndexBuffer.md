@@ -2,6 +2,11 @@
 ```c++
 IRecordingSubCommandBuffer& setIndexBuffer(IBufferResource& indexBuffer)
 ```
+
+### Returns
+Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | IBufferResource& indexBuffer| Index buffer to bind to state |
