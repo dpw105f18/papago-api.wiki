@@ -2,9 +2,8 @@ defined in header `"idevice.hpp"`
 
 `class IDevice;`
 
-IDevice is an interface which grants use of a GPU on a given computer. It is used for creating all other API objects, which require data to be allocated on the GPU. 
+IDevice is an interface which grants use of a GPU on a given computer. It is used for creating all other API objects, which require data to be allocated on the GPU. This Excludes the parser and shaders.
 
-It has the following functions available to developers:
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
