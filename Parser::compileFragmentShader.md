@@ -1,3 +1,4 @@
+## Compile Fragment Shader from string
 ```C++
 std::unique_ptr<IFragmentShader> compileFragmentShader(
   const std::string& source, 
