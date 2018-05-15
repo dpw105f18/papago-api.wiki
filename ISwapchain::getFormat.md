@@ -4,9 +4,10 @@
 uint32_t getFormat()
 ```
 
-returns the format the swapchain was given during its creation.
+### Returns
+Returns the format of swapchain image.
 
-## Exaample
+## Example
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
