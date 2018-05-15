@@ -3,22 +3,22 @@
 void IGraphicsQueue::submitCommands(
   const std::vector<std::reference_wrapper<ICommandBuffer>>& commands)
 ```
-
-Parameter | Type | Description
----|---|---
-commands | const std::vector<std::reference_wrapper\<ICommandBuffer\>>& | A collection of command buffers to submit to the queue
-
 Submits a collection of commandbuffers to the queue to be executed. 
 These commandbuffers must have been recorded before submitting or the behaviour is undefined.
 
-## Exceptions
+### Parameters
+| Parameter | Description |
+| ------------- | ------------- |
+commands | A collection of command buffers to submit to the queue
+
+### Exceptions
 Exception Type | Error Code | Description
 ---|---|---
 std::system_error | -1 | out of host memory
 std::system_error | -2 | out of device memory
 std::system_error | -4 | device lost
 
-## Example
+## Example of submitCommands
 ```C++
 #include <vector>
 #include <windows.h>
