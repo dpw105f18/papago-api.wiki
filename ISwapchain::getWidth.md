@@ -4,9 +4,10 @@
 uint32_t getWidth()
 ```
 
-returns the width the swapchain was given during its creation.
+### Returns
+Returns width of swapchain image.
 
-## Example
+## Example of getWidth
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
