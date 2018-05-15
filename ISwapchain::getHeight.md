@@ -3,10 +3,10 @@
 ```c++
 uint32_t getHeight()
 ```
+### Returns
+Returns height of swapchain image.
 
-returns the height the swapchain was given during its creation.
-
-## Example
+## Example of getHeight
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
