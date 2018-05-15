@@ -1,6 +1,6 @@
 ## Create a uniform buffer.
 ```c++
-unique_ptr\<IBufferResource\> createUniformBuffer(size_t size)
+unique_ptr<IBufferResource> createUniformBuffer(size_t size)
 ```
 ### Returns
 Returns a unique pointer to an IBufferResource containing a uniform buffer
