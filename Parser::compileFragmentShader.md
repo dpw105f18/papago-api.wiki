@@ -6,6 +6,10 @@ std::unique_ptr<IFragmentShader> compileFragmentShader(
 ```
 This function takes in the source code for a fragment shader in GLSL and compiles it into SPIR-V byte code, while also reading the bindings and includes them in the IFragmentShader object, which is later used by the RenderPass.
 
+### Returns
+Returns a unique pointer to an IFragmentShader Object.
+
+### Parameters
 | Parameter     | Description   |
 | ------------- | ------------- |
 | source        | the fragment shaders source code in GLSL |
