@@ -2,6 +2,10 @@
 ```c++
 IRecordingCommandBuffer& drawIndexed(size_t indexCount, size_t instanceCount = 1, size_t firstIndex = 0, size_t vertexOffset = 0, size_t firstInstance = 0)
 ```
+### Returns
+Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | indexCount| How many verticies do we draw |
