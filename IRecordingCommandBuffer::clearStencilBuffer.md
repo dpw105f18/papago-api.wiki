@@ -2,9 +2,13 @@
 ```c++
 IRecordingCommandBuffer& clearStencilBuffer(uint32_t value)
 ```
+This method records a command for clearing the currently bound stencil buffer.
 
+### Returns
+Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | value| Clear value of stencil buffer |
 
-This function is used to clear stencil buffers.
