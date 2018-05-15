@@ -1,8 +1,11 @@
 ## Set dynamic index of dynamic resource
 ```c++
-setDynamicIndex(const std::string & uniformName, size_t index)
+IRecordingCommandBuffer& setDynamicIndex(const std::string & uniformName, size_t index)
 ```
+### Returns
+Returns a reference to the IRecordingCommandBuffer, which the method was called on.
 
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | uniformName| The name of the uniform |
