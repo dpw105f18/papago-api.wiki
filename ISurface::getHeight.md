@@ -2,8 +2,10 @@
 ```c++
 size_t getHeight()
 ```
+### Returns
+Returns width of surface.
 
-## Example 
+## Example of getHeight
 ```c++
 #include "isurface.hpp"
 
