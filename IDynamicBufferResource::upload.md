@@ -1,7 +1,8 @@
 ## Upload to entire buffer
 
-`template<typename T> void upload(const std::vector<T>& data);`
-
+```c++
+template<typename T> void upload(const std::vector<T>& data)
+```
 Copies the data from a vector into the entire buffer.
 
 ### Parameters
@@ -10,9 +11,9 @@ Copies the data from a vector into the entire buffer.
 | data | The data in the vector will be uploaded to the GPU |
 
 ## Upload to sub resource at index
-
-`template<typename T> void upload(T& data, size_t index);`
-
+```c++
+template<typename T> void upload(T& data, size_t index)
+```
 Copies the data into a specific index of the buffer.
 
 ### Parameters
