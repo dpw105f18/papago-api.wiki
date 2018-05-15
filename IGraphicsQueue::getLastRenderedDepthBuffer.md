@@ -3,3 +3,5 @@
 ```c++
 IImageResource& getLastRenderedDepthBuffer()
 ```
+### Returns
+Returns IImageResource reference containing the last depth buffer rendered
