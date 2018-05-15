@@ -1,3 +1,5 @@
+This method is used to record a command for clearing a depth/stencil buffer.
+
 ## Clear the combined depth/stencil buffer
 ```c++
 IRecordingCommandBuffer& clearDepthStencilBuffer(float depth, uint32_t stencil)
