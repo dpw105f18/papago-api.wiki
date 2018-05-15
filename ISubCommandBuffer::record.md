@@ -2,6 +2,8 @@
 ```c++
 void record(IRenderPass& renderpass, std::function<void(IRecordingSubCommandBuffer&)> func)
 ```
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | renderpass | Renderpass describing the render state.
