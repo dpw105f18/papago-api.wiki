@@ -8,5 +8,5 @@ This should be called before uploading data to the image to make sure not to cor
 
 An image is considered 'in use' when it is used in a render pass and that render pass and associated commands are being executed on the GPU.
 
-### Return
+### Returns
 true if the resource is currently in use; otherwise, false
