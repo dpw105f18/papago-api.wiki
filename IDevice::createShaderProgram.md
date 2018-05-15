@@ -3,12 +3,16 @@
 unique_ptr<IShaderProgram> createShaderProgram (IVertexShader &vertexShader, IFragmentShader &fragmentShader)
 ```
 
+### Returns
+Returns a unique pointer to an IShaderProgram
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | vertexShader | vertexShader is a shader program contained in byte format, its used to create a full shaderprogram that is to be used in a renderpass. |
 | fragmentShader | fragmentShader is a shader program contained in byte format, its used used to create a full shaderprogram that is to be used in a renderpass. |
 
-## Example
+## Example of createShaderProgram
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
