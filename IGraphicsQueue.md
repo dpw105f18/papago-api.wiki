@@ -15,7 +15,7 @@ To execute the commands stored in an ICommandBuffer, it must be submitted for ex
 | [[getLastRenderedDepthBuffer\|IGraphicsQueue::getLastRenderedDepthBuffer]] | get access to the depth buffer rendered to last|
 
 
-
+## Example
 ```C++
 #include <vector>
 #include <windows.h>
