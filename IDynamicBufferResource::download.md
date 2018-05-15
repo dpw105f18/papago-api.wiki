@@ -5,7 +5,7 @@ template<typename T> std::vector<T> download()
 Copies the data from the entire buffer into a vector and returns the vector.
 
 ### Return
-A std::vector filled with the data from the buffer formatted as type T
+A vector filled with the data from the buffer formatted as type T
 
 ## Download sub resource from dynamic buffer at index
 ```c++
