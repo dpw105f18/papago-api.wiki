@@ -1,3 +1,5 @@
+This method records a command for clearing the color buffer.
+
 ## Clear color as float
 ```c++
 IRecordingCommandBuffer& clearColorBuffer(float red, float green, float blue, float alpha)
