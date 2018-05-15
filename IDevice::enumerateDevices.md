@@ -3,8 +3,10 @@
 static vector<unique_ptr<IDevice>> enumerateDevices(ISurface& surface, const Features& features, const Extensions& extensions);
 ```
 
-This method is used to return a collection of GPU devices on the system, which has certain features and extensions avaliable.
+### Returns
+Return a vector of unique pointers to IDevices, which has certain features and extensions avaliable.
 
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | surface | The window surface to draw to |
