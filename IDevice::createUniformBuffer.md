@@ -2,16 +2,21 @@
 ```c++
 unique_ptr\<IBufferResource\> createUniformBuffer(size_t size)
 ```
+### Returns
+Returns a unique pointer to an IBufferResource containing a uniform buffer
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | size | specifies how much space the uniformBuffer will take |
 
+### Exceptions
 Exception | Error Code | Description
 ---|---|---
 std::system_error|-1|out of host memory
 std::system_error|-2|out of device memory
 
-
+## Example of createUniformBuffer
 ```c++
 #include "idevice.hpp"
 
