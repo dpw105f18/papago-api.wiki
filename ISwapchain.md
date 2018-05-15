@@ -2,7 +2,7 @@ defined in header `"iswapchain.hpp"`
 
 `class ISwapchain;`
 
-Interface for the SwapChain class. It provides getters for Swapchain objects.
+Interface for the SwapChain class. A swapchain contains 1 or more on-screen framebuffers. Right now it can only be used for triple buffering. When an image from a swapchain is presented the front and back buffers are automatically switched around.
 
 ## Methods
 | Methods  | Description |
