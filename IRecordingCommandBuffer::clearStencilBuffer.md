@@ -1,3 +1,5 @@
+This method is used to record a command for clearing a stencil buffer.
+
 ## Clear stencil buffer
 ```c++
 IRecordingCommandBuffer& clearStencilBuffer(uint32_t value)
