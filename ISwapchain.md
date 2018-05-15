@@ -16,6 +16,7 @@ Interface for the SwapChain class. It provides getters for Swapchain objects.
 | ------------- |
 | eMailbox |
 
+## Example
 ```c++
 #include "isurface.hpp"
 #include "idevice.hpp"
