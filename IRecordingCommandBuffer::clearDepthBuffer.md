@@ -1,3 +1,5 @@
+This method is used to record a command for clearing a depth buffer.
+
 ## Clear depth buffer
 ```c++
 IRecordingCommandBuffer& clearDepthBuffer(float value) 
