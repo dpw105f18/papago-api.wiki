@@ -6,6 +6,10 @@ IRecordingCommandBuffer& execute(vector<unique_ptr<ISubCommandBuffer>>& subComma
 This method is used to record the commands of a collection of ISubCommandBuffers.
 The recording order, and thus execution order, of the ISubCommandBuffers is determined by their order in the submitted vector.
 
+### Returns
+Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+
+### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | subCommands| Vector of ISubCommandBuffers |
