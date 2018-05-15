@@ -7,13 +7,14 @@ Executes the submitted command buffers and presents the result to the surface.
 This method is not blocking, as the presenting is done on the GPU.
 To ensure this operation is complete use `IGraphicsQueue::wait()`.
 
+### Exceptions
 Exception Type | Error Code | Description
 ---|---|---
 std::system_error | -1 | out of host memory
 std::system_error | -2 | out of device memory
 std::system_error | -4 | device lost
 
-## Example
+## Example of present
 ```C++
 #include <vector>
 #include <windows.h>
