@@ -1,3 +1,4 @@
+## Compile Vertex Shader from string
 ```C++
 std::unique_ptr<IVertexShader> compileVertexShader(
   const std::string& source, 
