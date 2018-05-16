@@ -6,34 +6,24 @@ Different from an IBufferResource, this class may contain several sub resources,
 ## Enums
 | Format  | Description |
 | ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
-| eR8G8B8A8Unorm | download the data from the buffer |
-| eB8G8R8A8Unorm | tells if a buffer is currently being used by the GPU |
-| eS8Uint| uploads data to the buffer |
-| eD32Sfloat| download the data from the buffer |
-| eD32SfloatS8Uint| tells if a buffer is currently being used by the GPU |
-| eD24UnormS8Uint| tells if a buffer is currently being used by the GPU |
-
-| TypeEnums | Description |
-| ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
-
-| DepthTest | Description |
-| ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
-
-| ImageType | Description |
-| ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
+| eR8G8B8Unorm | Red Green Blue unsigned normalized integers |
+| eR8G8B8A8Unorm | Red Green Blue Alpha unsigned normalized integers|
+| eB8G8R8A8Unorm | Blue Green Red Alpha unsigned normalized integers|
+| eS8Uint| unsigned integer |
+| eD32Sfloat| float |
+| eD32SfloatS8Uint| float unsigned integer |
+| eD24UnormS8Uint| unsigned normalized integers unsigned integer |
 
 | SamplerD | Description |
 | ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
-
-| Wrap | Description |
-| ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
+| e1D | Indicates a 1-dimensional texture sampler |
+| e2D | Indicates a 2-dimensional texture sampler |
+| e3D | Indicates a 3-dimensional texture sampler |
 
 | TextureWrapMode | Description |
 | ------------- | ------------- |
-| eR8G8B8Unorm | uploads data to the buffer |
+| eClampToBorder | clamp to border wrap mode |
+| eClampToEdge | clamp to edge wrap mode |
+| eMirroredRepeat | mirrored repeat wrap mode |
+| eMirrorClampToEdge | mirror clamp to edge wrap mode. Only supported if VK_KHR_sampler_mirror_clamp_to_edge extension is enabled |
+| eRepeat | repeat wrapmode wrap mode |
