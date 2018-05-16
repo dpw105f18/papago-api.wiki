@@ -78,19 +78,11 @@ struct vec2
 
 int main()
 {
+   /*
+  setup code omitted
+  */
 
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
-
-   //Find a GPU
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Use the first GPU which is suitable
-   auto& device = devices[0];
-
-   //Examples of how to make 1, 2 and 3D texture samplers. They are later used during recording of commands. 
+   //Examples of how to make 1, 2 and 3D texture samplers. They are later used to read from an image.
    auto sampler1D = device->createTextureSampler1D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat);
    auto sampler2D = device->createTextureSampler2D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat, TextureWrapMode::eMirrorClampToEdge);
    auto sampler3D = device->createTextureSampler3D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat, TextureWrapMode::eMirrorClampToEdge, TextureWrapMode::eMirroredRepeat);
