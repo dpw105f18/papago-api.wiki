@@ -21,18 +21,9 @@ Returns a unique pointer to an IShaderProgram
 
 int main()
 {
-
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
-
-   //Search for GPUs
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Choose the first GPU
-   auto& device = devices[0];
-
+   /*
+  setup code omitted
+  */
    //Find the GLSL-SPIRV compiler
    auto parser = Parser("[Path to VulkanSDK]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
 
