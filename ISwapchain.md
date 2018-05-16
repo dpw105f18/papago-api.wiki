@@ -25,20 +25,9 @@ Interface for the SwapChain class. A swapchain contains 1 or more on-screen fram
 
 int main()
 {
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
-
-   //Enable the SwapChain extension
-   IDevice::Extensions extensions;
-   extensions.swapchain = true;
-
-   //Search for GPUs that supports the use of SwapChains
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      extensions);
-   //Choose the first GPU which supports SwapChains
-   auto& device = [0];
+   /*
+   setup code omitted
+   */ 
 
    //Create a SwapChain
    auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
