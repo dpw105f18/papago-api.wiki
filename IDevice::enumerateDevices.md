@@ -12,3 +12,26 @@ Return a vector of unique pointers to IDevices, which has certain features and e
 | surface | The window surface to draw to |
 | features | A collection of GPU features to enable on the device |
 | extensions | A collection of GPU extensions to require from the device |
+
+## Example of EnumerateDevices
+```C++
+#include <vector>
+#include <windows.h>
+#include "idevice.hpp"
+#include "ibufferrsource.hpp"
+#include "isurface.hpp"
+
+int main() {
+  /*
+  setup code omitted
+  */
+
+  unique_ptr<ISurface> surface = // create Surface
+
+  auto devices = IDevice::enumerateDevices(
+    *surface, 
+    {} /* features */, 
+    {} /* extensions */);
+  auto& d = devices[0]; // Pick first device
+}
+```
