@@ -6,13 +6,13 @@ Different from an IBufferResource, this class may contain several sub resources,
 ## Enums
 | Format  | Description |
 | ------------- | ------------- |
-| eR8G8B8Unorm | Red Green Blue unsigned normalized integers |
-| eR8G8B8A8Unorm | Red Green Blue Alpha unsigned normalized integers|
-| eB8G8R8A8Unorm | Blue Green Red Alpha unsigned normalized integers|
-| eS8Uint| unsigned integer |
-| eD32Sfloat| float |
-| eD32SfloatS8Uint| float unsigned integer |
-| eD24UnormS8Uint| unsigned normalized integers unsigned integer |
+| eR8G8B8Unorm | Three 8 bit color channels in the following order; Red, Green, Blue, of unsigned normalized floats. |
+| eR8G8B8A8Unorm | Four 8 bit color channels in the following order; Red, Green, Blue, Alpha, unsigned normalized floats.|
+| eB8G8R8A8Unorm | Four 8 bit color channels in the following order; Blue, Green, Red, Alpha, unsigned normalized floats.|
+| eS8Uint| a single channel with 8 bit unsigned integer |
+| eD32Sfloat| a single channel with 32 bit float |
+| eD32SfloatS8Uint| two channels in the following order: 32 bit float 8 bit unsigned integer  |
+| eD24UnormS8Uint| two channels in the following order: unsigned normalized float, unsigned integer |
 
 | SamplerD | Description |
 | ------------- | ------------- |
