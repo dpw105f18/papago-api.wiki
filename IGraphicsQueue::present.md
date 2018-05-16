@@ -15,7 +15,7 @@ std::system_error | -1 | out of host memory
 std::system_error | -2 | out of device memory
 std::system_error | -4 | device lost
 
-## Example of present
+## Example
 ```C++
 #include <vector>
 #include <windows.h>
@@ -23,51 +23,18 @@ std::system_error | -4 | device lost
 #include "ibufferrsource.hpp"
 #include "isurface.hpp"
 
-#define HEIGHT = 600;
-#define WIDTH = 800;
-
-constexpr auto windowClassName = TEXT("MyClassName");
-constexpr auto windowName = TEXT("MyWindowName");
-
-HWND create_window(size_t w, size_t h){
-  auto hInstance = GetModuleHandle(nullptr);
-
-  WNDCLASSEX wc = {};
-  wc.cbSize = sizeof(WNDCLASSEX);
-  wc.style = CS_HREDRAW | CS_VREDRAW;
-  wc.lpfnWndProc = wndProc;
-  wc.hInstance = hInstance;
-  wc.lpszClassName = windowClassName;
-
-  RegisterClassEx(&wc);
-
-  return CreateWindowEx(0,
-    windowClassName,
-    windowName,
-    WS_OVERLAPPEDWINDOW,
-    CW_USEDEFAULT, CW_USEDEFAULT,
-    w, h,
-    nullptr, nullptr,
-    hInstance, nullptr);
-}
-
 int main() {
-  HWND hWnd = create_window(WIDTH, HEIGHT);
-  auto s = ISurface::createWin32Surface(
-    WIDTH, HEIGHT, 
-    hWnd);
-  IDevice::Extensions extensions {};
-  extensions.swapchain = true;
-  auto vs = IDevice::enumerateDevices(
-    *s, 
-    {} /* features */, 
-    extensions);
-  auto& d = devices[0]; 
-  auto sc = d->createSwapChain(
-    Format::eR8G8B8A8Unorm, 
-    3, 
-    IDevice::PresentMode::eMailbox);
-  auto gq = d->createGraphicsQueue(*sc);
-  gq->present();
+  /*
+  setup code omitted
+  */ 
+  unique_ptr<ISwapChain> swapChain = // create swapchain
+  auto graphicsQueue = device->createGraphicsQueue(*swapChain);
+  
+  auto commandBuffer = device->createCommandBuffer();
+  /*
+   Record into commandBuffer omitted
+  */
+  graphicsQueue->submitCommands({commandBuffer})
+  graphicsQueue->present(); // Presents first image of swap chain, which has been drawn to
 }
 ```
