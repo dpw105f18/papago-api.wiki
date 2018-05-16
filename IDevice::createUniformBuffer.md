@@ -37,7 +37,7 @@ int main()
       {} /*features*/,
       {} /*extensions*/);
    //Use the first GPU which is suitable
-   auto& device = [0];
+   auto& device = devices[0];
 
    //Create a uniform buffer, it can be used later during command recording.
    auto uniformBufferExample = device->createUniformBuffer(sizeof(vec2));
