@@ -27,17 +27,9 @@ struct vec2
 
 int main()
 {
-
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
-
-   //Find a GPU
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Use the first GPU which is suitable
-   auto& device = devices[0];
+   /*
+   setup code omitted
+   */
 
    //Create a uniform buffer, it can then have data uploaded to it and be bound as a shader parameter.
    auto uniformBufferExample = device->createUniformBuffer(sizeof(vec2));
