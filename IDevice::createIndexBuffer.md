@@ -51,7 +51,7 @@ int main()
    }
    
    //Create a Index Buffer
-   auto indexBufferExample = device->createIndexBuffer(std::vector<uint32_t>
+   auto indexBufferExample = device->createIndexBuffer(std::vector<uint32_t>)
    {
       //Index buffer which arranges vertices to form a square
       0, 1, 2
