@@ -3,7 +3,7 @@
 size_t getHeight()
 ```
 ### Returns
-Returns width of surface.
+Returns height of surface, which is smaller than the height of the window given.
 
 ## Example of getHeight
 ```c++
@@ -14,7 +14,6 @@ int main()
    auto hwnd = someMethodForWindowHandleSetup();
    auto surface = ISurface::createWin32Surface(800, 600, hwnd);
 
-   //surfaceHeight is set to 600
    auto surfaceHeight = surface->getHeight();
 }
 ```
