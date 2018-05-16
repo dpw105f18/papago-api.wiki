@@ -1,6 +1,6 @@
 <details>
 <summary>
-## Rendering to image in swapchain
+Rendering to image in swapchain
 </summary>
 ```c++
 void record(IRenderPass& renderpass, ISwapchain& swaphain, std::function<void(IRecordingCommandBuffer&)> func)
