@@ -28,7 +28,7 @@ int main() {
   setup code omitted
   */
 
-  auto ub = d->createUniformBuffer(64); // ub points to an uniform buffer with 64 bytes of storage
+  auto ub = device->createUniformBuffer(64); // ub points to an uniform buffer with 64 bytes of storage
   std::vector<int> data { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
   ub->upload(data);
 }
