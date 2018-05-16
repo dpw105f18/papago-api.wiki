@@ -30,6 +30,7 @@ int main()
    //Compile the vertex and fragment shader from GLSL to SPIRV and store it in memory
    auto vertexShader = parser.compileVertexShader(readFile("shader/vertexShader.vert"),"main");
    auto fragmentShader = parser.compileFragmentShader(readFile("shader/fragmentShader.frag"),"main");
+
    //Use the vertex and fragment shader to create a complete shader program. This will be later used during render passes.
    auto shaderProgram = device->createShaderProgram(*vertexShader, *fragmentShader);
 }
