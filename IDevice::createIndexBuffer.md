@@ -41,7 +41,7 @@ int main()
    auto& device = devices[0];
 
    //Create a Vertex Buffer
-   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
+   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>)
    {
       //Vertices
       { -0.5 , -0.5 },
