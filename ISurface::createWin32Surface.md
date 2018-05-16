@@ -22,7 +22,9 @@ Returns a unique pointer to a new ISurface
 #define WIDTH = 800;
 
 int main() {
-  HWND hWnd = create_window(WIDTH, HEIGHT);
+  /*
+   Creation of win32 window and hwnd omitted
+  */
   auto surface = ISurface::createWin32Surface(
     WIDTH, HEIGHT, 
     hWnd);
