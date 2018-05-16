@@ -11,72 +11,43 @@ ISurface is an interface class for creating surfaces. The API does not support w
 | [[getHeight\|ISurface::getHeight]] | Returns the height of the surface |
 | [[createWin32Surface\|ISurface::createWin32Surface]] | Creates a Window Surface of type Win32 |
 
-```c++
+
+```C++
+#include <windows.h>
 #include "isurface.hpp"
 
-int main()
-{
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface::createWin32Surface(800, 600, hwnd);
+#define HEIGHT = 600;
+#define WIDTH = 800;
 
-   //surfaceWidth is set to 800
-   auto surfaceWidth = surface->getWidth();
-   //surfaceHeight is set to 600
-   auto surfaceHeight = surface->getHeight();
-}
+constexpr auto windowClassName = TEXT("MyClassName");
+constexpr auto windowName = TEXT("MyWindowName");
 
 //Non api-related method, only an example of how to create a window.
-HWND StartWindow(size_t width, size_t height)
-{
-	auto hInstance = GetModuleHandle(nullptr);
-	auto windowName = L"test window name";
-	auto windowClassName = L"testWindowClassName";
+HWND create_window(size_t w, size_t h){
+  auto hInstance = GetModuleHandle(nullptr);
 
-	WNDCLASSEX wc = {};
-	wc.cbSize = sizeof(WNDCLASSEX);
-	wc.style = CS_HREDRAW | CS_VREDRAW;
-	wc.lpfnWndProc = wndProc;
-	wc.hInstance = hInstance;
-	wc.hIcon = LoadIcon(nullptr, IDI_APPLICATION);
-	wc.hCursor = LoadCursor(nullptr, IDC_ARROW);
-	wc.hbrBackground = reinterpret_cast<HBRUSH>(COLOR_WINDOW + 2);
-	wc.lpszClassName = windowClassName;
-	wc.hIconSm = LoadIcon(nullptr, IDI_APPLICATION);
+  WNDCLASSEX wc = {};
+  wc.cbSize = sizeof(WNDCLASSEX);
+  wc.style = CS_HREDRAW | CS_VREDRAW;
+  wc.lpfnWndProc = wndProc;
+  wc.hInstance = hInstance;
+  wc.lpszClassName = windowClassName;
 
-	if (!RegisterClassEx(&wc))
-	{
-		throw std::runtime_error("Could not register window class");
-	}
+  RegisterClassEx(&wc);
 
-	HWND hwnd;
-	try {
-		hwnd = CreateWindowEx(0,
-			windowClassName,
-			windowName,
-			WS_OVERLAPPEDWINDOW,
-			CW_USEDEFAULT, CW_USEDEFAULT,
-			width, height,
-			nullptr, nullptr,
-			hInstance, nullptr);
-
-		if (!hwnd) throw std::runtime_error("Could not create window");
-
-		ShowWindow(hwnd, true);
-		UpdateWindow(hwnd);
-
-		return hwnd;
-	}
-	catch (const std::runtime_error& e)
-	{
-		auto errorCode = GetLastError();
-		std::cout << "error code: " << errorCode << "\nWhat: " << e.what() << std::endl;
-		throw;
-	}
-	catch (...)
-	{
-		auto errorCode = GetLastError();
-		std::cout << "error code: " << errorCode << "\nWhat: " << "..." << std::endl;
-	}
-	return nullptr;
+  return CreateWindowEx(0,
+    windowClassName,
+    windowName,
+    WS_OVERLAPPEDWINDOW,
+    CW_USEDEFAULT, CW_USEDEFAULT,
+    w, h,
+    nullptr, nullptr,
+    hInstance, nullptr);
 }
+
+int main() {
+  HWND hWnd = create_window(WIDTH, HEIGHT);
+  auto s = ISurface::createWin32Surface(
+    WIDTH, HEIGHT, 
+    hWnd);
 ```
