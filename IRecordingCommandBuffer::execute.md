@@ -1,6 +1,6 @@
 ## Record subcommand buffers for execution
 ```c++
-IRecordingCommandBuffer& execute(vector<unique_ptr<ISubCommandBuffer>>& subCommands)
+IRecordingCommandBuffer& execute(const vector<reference_wrapper<ISubCommandBuffer>>& subCommands)
 ```
 
 This method is used to record the commands of a collection of ISubCommandBuffers.
@@ -12,4 +12,4 @@ Returns a reference to the IRecordingCommandBuffer, which the method was called 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| subCommands| Vector of ISubCommandBuffers |
+| subCommands| Vector of ISubCommandBuffer references |
