@@ -33,7 +33,8 @@ The API does not include all common graphics API features yet. We have attempted
   * [[Parser|Parser]]
   * [[IShader|IShader]]
   * [[IShaderProgram|IShaderProgram]]
-  
+* [[API Enums|Enums]] 
+
 ## Examples
 * [[Single Triangle|Triangle]] (Not yet implemented)
 * [[Textured Cubes With Sequential Command Submission| Textured Cubes Sequential]] (Not yet implemented)
