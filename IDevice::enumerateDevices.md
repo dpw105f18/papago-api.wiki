@@ -32,6 +32,6 @@ int main() {
     *surface, 
     {} /* features */, 
     {} /* extensions */);
-  auto& d = devices[0]; // Pick first device
+  auto& device = devices[0]; // Pick first device
 }
 ```
