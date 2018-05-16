@@ -1,7 +1,6 @@
 defined in header `"api_enums.hpp"`
 
-IDynamicBufferResource is an interface to a dynamic buffer in the GPU.
-Different from an IBufferResource, this class may contain several sub resources, which can be switched between using commands. 
+api_enums contains all the enums that are used in this 
 
 ## Enums
 | Format  | Description |
