@@ -40,7 +40,7 @@ int main()
       {} /*features*/,
       {} /*extensions*/);
    //Use the first GPU which is suitable
-   auto& device = [0];
+   auto& device = devices[0];
 
    //Create a Vertex Buffer
    auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
