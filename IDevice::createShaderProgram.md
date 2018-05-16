@@ -31,7 +31,7 @@ int main()
       {} /*features*/,
       {} /*extensions*/);
    //Choose the first GPU
-   auto& device = [0];
+   auto& device = devices[0];
 
    //Find the GLSL-SPIRV compiler
    auto parser = Parser("[Path to VulkanSDK]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
