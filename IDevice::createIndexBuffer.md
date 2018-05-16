@@ -28,34 +28,16 @@ struct vec2
 
 int main()
 {
+   /*
+   setup code omitted
+   */
 
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
-
-   //Find a GPU
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Use the first GPU which is suitable
-   auto& device = devices[0];
-
-   //Create a Vertex Buffer
-   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
-   {
-      //Vertices
-      { -0.5 , -0.5 },
-      { 0.0 , -0.5 },
-      { 0.5 , 0.5 },
-      { -0.5 , 0.5 }
-   })
-   
    //Create a Index Buffer
    auto indexBufferExample = device->createIndexBuffer(std::vector<uint32_t>
    {
       //Index buffer which arranges vertices to form a square
       0, 1, 2
       2, 3, 0
-   })
+   });
 }
 ```
