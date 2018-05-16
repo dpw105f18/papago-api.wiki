@@ -1,17 +1,17 @@
 defined in header `"api_enums.hpp"`
 
-api_enums contains all the enums that are used in this 
+api_enums.hpp contains all the enums that are available to developers. 
 
 ## Enums
 | Format  | Description |
 | ------------- | ------------- |
-| eR8G8B8Unorm | Three 8 bit color channels in the following order; Red, Green, Blue, of unsigned normalized floats. |
-| eR8G8B8A8Unorm | Four 8 bit color channels in the following order; Red, Green, Blue, Alpha, unsigned normalized floats.|
-| eB8G8R8A8Unorm | Four 8 bit color channels in the following order; Blue, Green, Red, Alpha, unsigned normalized floats.|
-| eS8Uint| a single channel with 8 bit unsigned integer |
-| eD32Sfloat| a single channel with 32 bit float |
-| eD32SfloatS8Uint| two channels in the following order: 32 bit float 8 bit unsigned integer  |
-| eD24UnormS8Uint| two channels in the following order: unsigned normalized float, unsigned integer |
+| eR8G8B8Unorm | Three 8 bit color channels in the following order; Red, Green, Blue of unsigned normalized floats. |
+| eR8G8B8A8Unorm | Four 8 bit color channels in the following order; Red, Green, Blue, Alpha of unsigned normalized floats.|
+| eB8G8R8A8Unorm | Four 8 bit color channels in the following order; Blue, Green, Red, Alpha of unsigned normalized floats.|
+| eS8Uint| A single channel with 8 bit unsigned integer |
+| eD32Sfloat| A single channel with 32 bit float |
+| eD32SfloatS8Uint| Two channels in the following order: 32 bit float 8 bit unsigned integer  |
+| eD24UnormS8Uint| Two channels in the following order: unsigned normalized float, unsigned integer |
 
 | SamplerD | Description |
 | ------------- | ------------- |
