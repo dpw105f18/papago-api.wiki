@@ -88,7 +88,7 @@ int main()
       {} /*features*/,
       {} /*extensions*/);
    //Use the first GPU which is suitable
-   auto& device = [0];
+   auto& device = devices[0];
 
    //Examples of how to make 1, 2 and 3D texture samplers. They are later used during recording of commands. 
    auto sampler1D = device->createTextureSampler1D(Filter::eLinear, Filter::eLinear, TextureWrapMode::eMirroredRepeat);
