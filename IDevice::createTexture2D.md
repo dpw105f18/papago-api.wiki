@@ -25,16 +25,10 @@ std::system_error|-2|out of device memory
 
 int main()
 {
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+   /*
+  setup code omitted
+  */
 
-   //Find a GPU
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Use the first GPU which is suitable
-   auto& device = [0];
    //create a 2D texture
    auto textureExample = device->createTexture2D(800, 600, Format::eR8G8B8A8Unorm);
 }
