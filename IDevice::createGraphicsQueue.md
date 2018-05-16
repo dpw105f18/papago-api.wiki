@@ -27,26 +27,12 @@ std::runtime_error|"Unknown presentmode"|a non supported presentmode was used
 
 int main()
 {
-auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+   /*
+   setup code omitted
+   */
+   unique_ptr<ISwapChain> swapChain = // create swap chain
 
-   //Enable the SwapChain extension
-   IDevice::Extensions extensions;
-   extensions.swapchain = true;
-
-   //Search for GPUs that supports the use of SwapChains
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      extensions);
-   //Choose the first GPU which supports SwapChains
-   auto& device = devices[0];
-
-   //Create a SwapChain
-   auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, 
-   IDevice::PresentMode::eMailbox);
-
-   //Create a graphicsqueue, this will be later used during recording of commands.
+   //Create a graphics queue, which is used to execute commands.
    auto graphicsQueue = device->createGraphicsQueue(*swapChain);
 }
 ```
