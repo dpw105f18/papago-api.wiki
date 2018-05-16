@@ -13,6 +13,7 @@ Note: Calling record multiple times overrides the previous recordings.
 | swapchain|  Swapchain to draw to |
 | func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
 
+<hr>
 ## Rendering to a color buffer
 ```c++
 void record(IRenderPass& renderpass, IImageResource& target, std::function<void(IRecordingCommandBuffer&)> func)
