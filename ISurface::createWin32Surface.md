@@ -52,4 +52,5 @@ int main() {
   auto s = ISurface::createWin32Surface(
     WIDTH, HEIGHT, 
     hWnd);
+}
 ```
