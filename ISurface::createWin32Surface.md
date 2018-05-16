@@ -21,32 +21,6 @@ Returns a unique pointer to a new ISurface
 #define HEIGHT = 600;
 #define WIDTH = 800;
 
-constexpr auto windowClassName = TEXT("MyClassName");
-constexpr auto windowName = TEXT("MyWindowName");
-
-//Non api-related method, only an example of how to create a window.
-HWND create_window(size_t w, size_t h){
-  auto hInstance = GetModuleHandle(nullptr);
-
-  WNDCLASSEX wc = {};
-  wc.cbSize = sizeof(WNDCLASSEX);
-  wc.style = CS_HREDRAW | CS_VREDRAW;
-  wc.lpfnWndProc = wndProc;
-  wc.hInstance = hInstance;
-  wc.lpszClassName = windowClassName;
-
-  RegisterClassEx(&wc);
-
-  return CreateWindowEx(0,
-    windowClassName,
-    windowName,
-    WS_OVERLAPPEDWINDOW,
-    CW_USEDEFAULT, CW_USEDEFAULT,
-    w, h,
-    nullptr, nullptr,
-    hInstance, nullptr);
-}
-
 int main() {
   HWND hWnd = create_window(WIDTH, HEIGHT);
   auto surface = ISurface::createWin32Surface(
