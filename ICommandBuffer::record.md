@@ -1,4 +1,7 @@
+<details>
+<summary>
 ## Rendering to image in swapchain
+</summary>
 ```c++
 void record(IRenderPass& renderpass, ISwapchain& swaphain, std::function<void(IRecordingCommandBuffer&)> func)
 ```
@@ -12,7 +15,7 @@ Note: Calling record multiple times overrides the previous recordings.
 | renderpass| Renderpass  describing render state|
 | swapchain|  Swapchain to draw to |
 | func| Lambda expression to record commands. Please see [IRecordingCommandBuffer](https://github.com/dpw105f18/papago-api/wiki/IRecordingCommandBuffer) |
-
+</details>
 ## Rendering to a color buffer
 ```c++
 void record(IRenderPass& renderpass, IImageResource& target, std::function<void(IRecordingCommandBuffer&)> func)
