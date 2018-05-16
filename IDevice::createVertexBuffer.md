@@ -31,24 +31,17 @@ struct vec2
 int main()
 {
 
-   auto hwnd = StartWindow(800, 600);
-   auto surface = ISurface:createWin32Surface(800, 600, hwnd);
+   /*
+  setup code omitted
+  */
 
-   //Find a GPU
-   auto devices = IDevice::enumerateDevices(
-      surface, 
-      {} /*features*/,
-      {} /*extensions*/);
-   //Use the first GPU which is suitable
-   auto& device = devices[0];
-
-   //Create a Vertex Buffer
-   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
-   {
-      //Vertices for a triangle
-      { 0.0 , -0.5 },
-      { 0.5 , 0.5 },
-      { -0.5 , 0.5 }
-   })
+  //Create a Vertex Buffer
+  auto vertexBufferExample = device->createVertexBuffer(std::vector<vec3>
+  {
+     //Vertices for a triangle
+     { 0.0 , -0.5, 0.5 },
+     { 0.5 , 0.5, 0.5 },
+     { -0.5 , 0.5, 0.5 }
+  })
 }
 ```
