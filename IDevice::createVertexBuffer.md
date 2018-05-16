@@ -43,7 +43,7 @@ int main()
    auto& device = devices[0];
 
    //Create a Vertex Buffer
-   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>
+   auto vertexBufferExample = device->createVertexBuffer(std::vector<vec2>)
    {
       //Vertices for a triangle
       { 0.0 , -0.5 },
