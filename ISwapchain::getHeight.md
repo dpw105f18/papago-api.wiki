@@ -29,7 +29,7 @@ int main()
       {} /*features*/,
       extensions);
    //Choose the first GPU which supports SwapChains
-   auto& device = [0];
+   auto& device = devices[0];
 
    //Create a SwapChain
    auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
