@@ -17,21 +17,3 @@ This however allows the command buffers to be reused across many different frame
 | [[getLastRenderedDepthBuffer\|IGraphicsQueue::getLastRenderedDepthBuffer]] | get access to the depth buffer rendered to last|
 
 
-## Example
-```C++
-#include <vector>
-#include <windows.h>
-#include "idevice.hpp"
-#include "ibufferrsource.hpp"
-#include "isurface.hpp"
-
-int main() {
-   /*
-  setup code omitted
-  */ 
-
-  unique_ptr<ISwapChain> swapChain = // create swapchain
-  auto graphicsQueue = d->createGraphicsQueue(*swapChain);
-  graphicsQueue->present(); // Presents first image of swap chain, which has not been drawn to.
-}
-```
