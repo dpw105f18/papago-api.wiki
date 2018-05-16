@@ -3,7 +3,7 @@
 size_t getWidth()
 ```
 ### Returns
-Returns width of surface
+Returns width of surface, which is smaller than the width of the window given.
 
 ## Example of getWidth
 ```c++
