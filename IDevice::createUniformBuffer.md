@@ -39,7 +39,7 @@ int main()
    //Use the first GPU which is suitable
    auto& device = devices[0];
 
-   //Create a uniform buffer, it can be used later during command recording.
+   //Create a uniform buffer, it can then have data uploaded to it and be bound as a shader parameter.
    auto uniformBufferExample = device->createUniformBuffer(sizeof(vec2));
 }
 ```
