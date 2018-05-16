@@ -26,20 +26,6 @@ std::system_error | -4 | device lost
 #define HEIGHT = 600;
 #define WIDTH = 800;
 
-struct V { float x, y, z; }
-
-const std::vector<V> v {
-  {-0.5, -0.5, 0.0},
-  {-0.5,  0.5, 0.0},
-  { 0.5,  0.5, 0.0},
-  { 0.5, -0.5, 0.0}
-};
-
-const std::vector<unsigned int> i {
-   0, 1, 2,
-   0, 2, 3
-};
-
 constexpr auto windowClassName = TEXT("MyClassName");
 constexpr auto windowName = TEXT("MyWindowName");
 
@@ -82,7 +68,6 @@ int main() {
     3, 
     IDevice::PresentMode::eMailbox);
   auto gq = d->createGraphicsQueue(*sc);
-  gq->getNextFrameIndex();
   gq->present();
 }
 ```
