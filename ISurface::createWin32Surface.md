@@ -49,7 +49,7 @@ HWND create_window(size_t w, size_t h){
 
 int main() {
   HWND hWnd = create_window(WIDTH, HEIGHT);
-  auto s = ISurface::createWin32Surface(
+  auto surface = ISurface::createWin32Surface(
     WIDTH, HEIGHT, 
     hWnd);
 }
