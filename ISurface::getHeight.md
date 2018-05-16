@@ -11,7 +11,9 @@ Returns height of surface, which is smaller than the height of the window given.
 
 int main()
 {
-   // Creation of win32 window and hwnd omitted
+   /*
+    Creation of win32 window and hwnd omitted
+   */
    auto surface = ISurface::createWin32Surface(800, 600, hwnd);
 
    auto surfaceHeight = surface->getHeight();
