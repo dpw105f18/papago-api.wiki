@@ -13,7 +13,7 @@ api_enums.hpp contains all the enums that are available to developers.
 | eD32SfloatS8Uint| Two channels in the following order: 32 bit float 8 bit unsigned integer  |
 | eD24UnormS8Uint| Two channels in the following order: unsigned normalized float, unsigned integer |
 
-##Enums for texture sampling
+## Enums for texture sampling
 | SamplerD | Description |
 | ------------- | ------------- |
 | e1D | Indicates a 1-dimensional texture sampler |
