@@ -1,15 +1,10 @@
 ## Create a graphicsqueue
 ```c++
-unique_ptr<IGraphicsQueue> createGraphicsQueue(ISwapchain& swapChain)
+unique_ptr<IGraphicsQueue> createGraphicsQueue()
 ```
 
 ### Returns
 Returns a unique pointer to an [[IGraphicsQueue]].
-
-### Parameters
-| Parameter | Description |
-| ------------- | ------------- |
-| swapChain | [[ISwapchain]] used to associate it with a graphicsqueue. |
 
 ## Exceptions
 Exception | Error Code | Description
@@ -30,9 +25,8 @@ int main()
    /*
    setup code omitted
    */
-   unique_ptr<ISwapchain> swapChain = // create swap chain
 
    //Create a graphics queue, which is used to execute commands.
-   auto graphicsQueue = device->createGraphicsQueue(*swapChain);
+   auto graphicsQueue = device->createGraphicsQueue();
 }
 ```
