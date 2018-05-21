@@ -4,4 +4,4 @@ unique_ptr<ISubCommandBuffer> createSubCommandBuffer ()
 ```
 
 ### Returns
-Returns a unique pointer to an ISubCommandBuffer.
+Returns a unique pointer to an [[ISubCommandBuffer]].
