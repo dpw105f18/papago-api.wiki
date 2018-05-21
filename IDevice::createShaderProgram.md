@@ -4,7 +4,7 @@ unique_ptr<IShaderProgram> createShaderProgram (IVertexShader &vertexShader, IFr
 ```
 
 ### Returns
-Returns a unique pointer to an IShaderProgram
+Returns a unique pointer to an [[IShaderProgram]] instance.
 
 ### Parameters
 | Parameter | Description |
