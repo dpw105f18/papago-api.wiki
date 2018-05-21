@@ -5,6 +5,8 @@ defined in header `"ibufferresource.hpp"`
 IBufferResource is an interface to a buffer of data on the GPU.
 This class is used to create both index and vertex buffers, but also static uniform buffers, which are bound to shaders. 
 
+Creation of this class is done through the [[IDevice]] class with the [[createVertexBuffer|IDevice::createVertexBuffer]], [[createIndexBuffer|IDevice::createIndexBuffer]], or [[createUniformBuffer|IDevice::createUniformBuffer]].
+
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
