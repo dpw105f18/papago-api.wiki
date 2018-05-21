@@ -5,11 +5,11 @@ IRecordingCommandBuffer& setDynamicIndex(const std::string & uniformName, size_t
 This method records a command for updating the index of the sub resource pointed to in a dynamic buffer.
 
 ### Returns
-Returns a reference to the IRecordingCommandBuffer, which the method was called on.
+Returns a reference to the [[IRecordingCommandBuffer]], which the method was called on.
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | uniformName| The name of the uniform |
-| index| The index into the dynamic buffer bound on the current IRenderPass to the uniform with uniformName |
+| index | The index into the dynamic buffer bound on the current IRenderPass to the uniform with uniformName |
 
