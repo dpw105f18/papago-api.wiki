@@ -21,7 +21,7 @@ void record(IRenderPass& renderpass, IImageResource& target, std::function<void(
 | Parameter | Description |
 | ------------- | ------------- |
 | renderpass| [[IRenderpass]] describing render state|
-| target|  [[IColorResource]] to draw to |
+| target|  [[IImageResource]] to draw to |
 | func| Lambda expression to record commands. Please see [[IRecordingCommandBuffer]] |
 
 ## Rendering to a color buffer and a depth/stencil buffer
@@ -32,6 +32,6 @@ void record(IRenderPass&, IImageResource& color, IImageResource& depth, std::fun
 | Parameter | Description |
 | ------------- | ------------- |
 | renderpass| [[IRenderpass]] describing render state|
-| color|  [[IColorResource]] to draw to |
+| color|  [[IImageResource]] to draw to |
 | depth| [[IBufferResource]] to draw depth information to |
 | func| Lambda expression to record commands. Please see [[IRecordingCommandBuffer]] |
