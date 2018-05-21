@@ -5,7 +5,7 @@ defined in header `"iimagerresource.hpp"`
 IImageResource is an interface to image data that is located in the GPU. Objects of this class can be used to represent both on and off screen color and depth buffers.
 
 Creating an instance of this class containing color data is done using the [[createTexture2D|IDevice::createTexture2D]] on [[IDevice]].
-For depth data use [[createDepthResource|IDevice::createDepthTexture2D]].
+For depth data use [[createDepthTexture2D|IDevice::createDepthTexture2D]].
 
 ## Methods
 | Methods  | Description |
