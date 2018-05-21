@@ -3,13 +3,13 @@
 void IGraphicsQueue::submitCommands(
   const std::vector<std::reference_wrapper<ICommandBuffer>>& commands)
 ```
-Submits a collection of commandbuffers to the queue to be executed. 
-These commandbuffers must have been recorded before submitting or the behaviour is undefined.
+Submits a collection of [[ICommandbuffers|ICommandbuffer]] to the queue to be executed. 
+These [[ICommandbuffers|ICommandbuffer]] must have been recorded before submitting or the behaviour is undefined.
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-commands | A collection of command buffers to submit to the queue
+commands | A collection of [[ICommandbuffers|ICommandbuffer]] to submit to the queue
 
 ### Exceptions
 Exception Type | Error Code | Description
