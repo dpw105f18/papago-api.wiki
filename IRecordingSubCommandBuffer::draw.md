@@ -1,6 +1,10 @@
 ## Record draw call using no index buffer
 ```c++
-IRecordingSubCommandBuffer& draw(size_t vertexCount, size_t instanceCount, size_t firstVertex, size_t firstInstance)
+IRecordingSubCommandBuffer& draw(
+  size_t vertexCount, 
+  size_t instanceCount = 1, 
+  size_t firstVertex   = 0, 
+  size_t firstInstance = 0)
 ```
 ### Returns
 Returns a reference to the [[IRecordingSubCommandBuffer]], which the method was called on.
