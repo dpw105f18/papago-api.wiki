@@ -6,7 +6,7 @@ void present()
 Executes the submitted command buffers and presents the result to the surface.
 This method is not blocking, as the presenting is done on the GPU.
 To ensure this operation is complete use `IGraphicsQueue::wait()`.
-Presenting a swapchain, this will automatically switch around the front and back buffers.
+Presenting a [[ISwapchain]], this will automatically switch around the front and back buffers.
 
 ### Exceptions
 Exception Type | Error Code | Description
