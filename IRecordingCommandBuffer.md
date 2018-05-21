@@ -18,4 +18,4 @@ Actual draw calls and bindings are done on the [[ISubCommandBuffers|ISubCommandB
 | [[clearDepthStencilBuffer\|IRecordingCommandBuffer::clearDepthStencilBuffer]] | Records the clearing of the combined depth and stencil buffer bound to the current render target.|
 | [[clearDepthBuffer\|IRecordingCommandBuffer::clearDepthBuffer]] | Records the clearing of the depth buffer of the bound render target. This buffer must be a depth-only buffer. |
 | [[clearStencilBuffer\|IRecordingCommandBuffer::clearStencilBuffer]] | Records the clearing of the stencil buffer of the bound render target. This buffer must be a stencil-only buffer. |
-| [[setDynamicIndex\|IRecordingCommandBuffer::setDynamicIndex]] | Records the binding of which index in a [[IDynamicBuffer]] to use. |
+| [[setDynamicIndex\|IRecordingCommandBuffer::setDynamicIndex]] | Records the binding of which index in a [[IDynamicBufferResource]] to use. |
