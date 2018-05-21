@@ -4,7 +4,7 @@
 uint32_t getHeight()
 ```
 ### Returns
-Returns height of swapchain image.
+Returns height of [[ISwapchain]] color buffer.
 
 ## Example of getHeight
 ```c++
