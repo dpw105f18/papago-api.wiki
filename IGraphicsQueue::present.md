@@ -3,6 +3,10 @@
 void present(ISwapchain& swapchain)
 ```
 
+| Parameter | Description |
+| ------------- | ------------- |
+| swapchain| The swapchain to present to. |
+
 Executes the submitted command buffers and presents the result to the surface.
 This method is not blocking, as the presenting is done on the GPU.
 To ensure this operation is complete use `IGraphicsQueue::wait()`.
