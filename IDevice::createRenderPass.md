@@ -3,7 +3,7 @@
 unique_ptr<IRenderPass> createRenderPass (IShaderProgram & program, uint32_t width, uint32_t height, Format colorFormat)
 ```
 ### Returns
-Returns a unique pointer to an IRenderPass. 
+Returns a unique pointer to an [[IRenderPass]]. 
 
 ### Parameters
 | Parameter | Description |
