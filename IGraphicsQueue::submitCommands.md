@@ -9,7 +9,7 @@ These [[ICommandbuffers|ICommandbuffer]] must have been recorded before submitti
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-commands | A collection of [[ICommandbuffers|ICommandbuffer]] to submit to the queue
+commands | A collection of [[ICommandbuffers\|ICommandbuffer]] to submit to the queue
 
 ### Exceptions
 Exception Type | Error Code | Description
