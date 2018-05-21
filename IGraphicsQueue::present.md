@@ -1,6 +1,6 @@
 ## Present drawn image to screen
 ```c++
-void present()
+void present(ISwapchain& swapchain)
 ```
 
 Executes the submitted command buffers and presents the result to the surface.
@@ -28,13 +28,13 @@ int main() {
   setup code omitted
   */ 
   unique_ptr<ISwapChain> swapChain = // create swapchain
-  auto graphicsQueue = device->createGraphicsQueue(*swapChain);
+  auto graphicsQueue = device->createGraphicsQueue();
   
   auto commandBuffer = device->createCommandBuffer();
   /*
    Record into commandBuffer omitted
   */
   graphicsQueue->submitCommands({commandBuffer})
-  graphicsQueue->present(); // Presents first image of swap chain, which has been drawn to
+  graphicsQueue->present(*swapChain); // Presents first image of swap chain, which has been drawn to
 }
 ```
