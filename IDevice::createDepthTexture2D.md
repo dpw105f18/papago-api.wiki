@@ -3,7 +3,7 @@
 unique_ptr<IImageResource> createDepthTexture2D (uint32_t width, uint32_t height, Format format)
 ```
 ### Returns
-Returns a unique pointer to an IImageResource containing a single depth texture.
+Returns a unique pointer to an [[IImageResource]] containing a single depth texture.
 
 ### Parameters
 | Parameter | Description |
