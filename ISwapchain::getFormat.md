@@ -5,7 +5,7 @@ uint32_t getFormat()
 ```
 
 ### Returns
-Returns the format of swapchain image.
+Returns the [[format|Enums]] of swapchain image.
 
 ## Example
 ```c++
