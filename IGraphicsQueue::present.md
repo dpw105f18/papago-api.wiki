@@ -7,7 +7,7 @@ void present(ISwapchain& swapchain)
 | ------------- | ------------- |
 | swapchain| The swapchain to present to. |
 
-Executes the submitted command buffers and presents the result to the surface.
+Presents the result of the submitted ICommandBuffers to the surface.
 This method is not blocking, as the presenting is done on the GPU.
 To ensure this operation is complete use `IGraphicsQueue::wait()`.
 Presenting a [[ISwapchain]], this will automatically switch around the front and back buffers.
