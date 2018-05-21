@@ -9,4 +9,4 @@ void record(
 | Parameter | Description |
 | ------------- | ------------- |
 | renderpass | [[IRenderpass]] describing the render state.
-| func| Lambda expression to record commands. Please see [[ISubRecordingCommandBuffer]] |
+| func| Lambda expression to record commands. Please see [[IRecordingSubCommandBuffer]]. |
