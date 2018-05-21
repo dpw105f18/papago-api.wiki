@@ -12,6 +12,6 @@ Returns a reference to the [[IRecordingCommandBuffer]], which the method was cal
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| depth | Clear value of bound depth buffer |
+| depth | Clear value of bound depth buffer between 0.0f and 1.0f |
 | stencil| Clear value of stencil buffer |
 
