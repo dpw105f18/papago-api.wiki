@@ -2,7 +2,7 @@ defined in header `"iswapchain.hpp"`
 
 `class ISwapchain;`
 
-Interface for the SwapChain class. A swapchain contains 1 or more on-screen framebuffers. Right now it can only be used for triple buffering. When an image from a swapchain is presented the front and back buffers are automatically switched around.
+Interface for the Swapchain class. A swapchain contains 1 or more on-screen framebuffers. Right now it can only be used for triple buffering. When an image from a swapchain is presented the front and back buffers are automatically switched around.
 
 ## Methods
 | Methods  | Description |
@@ -30,7 +30,7 @@ int main()
    */ 
    
    //Get the path to the GLSL-SPIRV compiler
-   auto parser = Parser("[Filepath to VulkanSDK]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
+   auto parser = Parser("[Filepath to glslangValidator.exe]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
 
    //Compilation of shaders
    auto vertexShader = parser.compileVertexShader(readFile("shader/vertexShader.vert"), "main");
