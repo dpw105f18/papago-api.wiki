@@ -4,7 +4,7 @@ unique_ptr<IGraphicsQueue> createGraphicsQueue(ISwapchain& swapChain)
 ```
 
 ### Returns
-Returns a unique pointer to an IGraphicsQueue.
+Returns a unique pointer to an [[IGraphicsQueue]].
 
 ### Parameters
 | Parameter | Description |
