@@ -33,8 +33,8 @@ Returns a unique pointer to an [[ISampler]] representing a 2 dimensional texture
 | ------------- | ------------- |
 | magFilter| [[Filter\|Enums]] used when the sample rate is larger than the source|
 | minFilter| [[Filter\|Enums]] used when the sample rate is smaller than the source|
-| modeU| [Wrapmode\|Enums] on U axis |
-| modeV| [Wrapmode\|Enums] on V axis |
+| modeU| [[Wrapmode\|Enums]] on U axis |
+| modeV| [[Wrapmode\|Enums]] on V axis |
 
 ### Exceptions
 Exception | Error Code | Description
@@ -55,9 +55,9 @@ Returns a unique pointer to an [[ISampler]] representing a 3 dimensional texture
 | ------------- | ------------- |
 | magFilter| [[Filter\|Enums]] used when the sample rate is larger than the source|
 | minFilter| [[Filter\|Enums]] used when the sample rate is smaller than the source|
-| modeU| [Wrapmode\|Enums] on U axis |
-| modeV| [Wrapmode\|Enums] on V axis |
-| modeW| [Wrapmode\|Enums] on W axis |
+| modeU| [[Wrapmode\|Enums]] on U axis |
+| modeV| [[Wrapmode\|Enums]] on V axis |
+| modeW| [[Wrapmode\|Enums]] on W axis |
 
 ### Exceptions
 Exception | Error Code | Description
