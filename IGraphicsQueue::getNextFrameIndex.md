@@ -1,7 +1,6 @@
 `size_t getNextFrameIndex()`
 
 Retrieves the index of the frame to be presented.
-`IGraphicsQueue::present()` must be called between calls to this function, and this function must be called before the first call to `IGraphicsQueue::present()`.
 Calling this function more than one time per frame results in undefined behavior.
 
 ### Return
