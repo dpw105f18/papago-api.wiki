@@ -6,7 +6,7 @@ Creates an instance of the parser class which uses the program that the compileP
 The implementation expects an executable like glslvalidator.exe from https://github.com/KhronosGroup/glslang or similar.
 
 ### Returns
-Returns a Parser object.
+Returns a [[Parser]] object.
 
 ### Parameters
 Parameter | Description
