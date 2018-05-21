@@ -3,10 +3,11 @@ defined in header `"igraphics_queue.hpp"`
 `class IGraphicsQueue;`
 
 IGraphicsQueue is an interface to the queue used by the GPU.
-To execute the commands stored in an ICommandBuffer, it must be submitted for execution on the queue.
+To execute the commands stored in an [[ICommandBuffer]], it must be submitted for execution on the queue.
 Thus, the commands recorded have no effect before being executed on the queue.
-This however allows the command buffers to be reused across many different frames, which combats CPU-boundness.
+This, however, allows the command buffers to be reused across many different frames, which combats CPU-boundness.
 
+An instance of this class an be created by using the [[createGraphicsQueue|IDevice::createGraphicsQueue]] method on [[IDevice]]
 
 ## Methods
 | Methods  | Description |
