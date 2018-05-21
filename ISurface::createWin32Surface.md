@@ -4,7 +4,7 @@ static unique_ptr<ISurface> createWin32Surface(size_t, size_t, HWND)
 ```
 
 ### Returns
-Returns a unique pointer to a new ISurface
+Returns a unique pointer to a new [[ISurface]]
 
 ### Parameters
 | Parameter | Description |
