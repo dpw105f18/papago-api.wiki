@@ -1,4 +1,4 @@
-Waits for all submitted command buffers to be done executing.
+Waits for all submitted [[ICommandBuffers|ICommandBuffer]] to be done executing.
 
 Exception Type | Error Code | Description
 ---|---|---
