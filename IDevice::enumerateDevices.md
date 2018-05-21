@@ -4,7 +4,7 @@ static vector<unique_ptr<IDevice>> enumerateDevices(ISurface& surface, const Fea
 ```
 
 ### Returns
-Return a vector of unique pointers to [[IDevices]], which has certain features and extensions avaliable.
+Return a vector of unique pointers to [[IDevices|IDevice]], which has certain features and extensions avaliable.
 
 ### Parameters
 | Parameter | Description |
