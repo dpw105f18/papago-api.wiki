@@ -4,14 +4,14 @@ unique_ptr<ISampler> createTextureSampler1D(Filter magFilter, Filter minFilter, 
 ```
 
 ### Returns 
-Returns a unique pointer to an ISampler representing a 1 dimensional texture sampler
+Returns a unique pointer to an [[ISampler]] representing a 1 dimensional texture sampler
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| magFilter| Magnification filter |
-| minFilter| Minification filter |
-| modeU | Wrapmode on U axis | 
+| magFilter| [[Filter\|Enums]] used when the sample rate is larger than the source|
+| minFilter| [[Filter\|Enums]] used when the sample rate is smaller than the source|
+| modeU | [[Wrapmode\|Enums]] on U axis | 
 
 ### Exceptions
 Exception | Error Code | Description
@@ -26,15 +26,15 @@ unique_ptr<ISampler> createTextureSampler2D(Filter magFilter, Filter minFilter, 
 ```
 
 ### Returns 
-Returns a unique pointer to an ISampler representing a 2 dimensional texture sampler
+Returns a unique pointer to an [[ISampler]] representing a 2 dimensional texture sampler
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| magFilter| Magnification filter |
-| minFilter| Minification filter |
-| modeU| Wrapmode on U axis |
-| modeV| Wrapmode on V axis |
+| magFilter| [[Filter\|Enums]] used when the sample rate is larger than the source|
+| minFilter| [[Filter\|Enums]] used when the sample rate is smaller than the source|
+| modeU| [Wrapmode\|Enums] on U axis |
+| modeV| [Wrapmode\|Enums] on V axis |
 
 ### Exceptions
 Exception | Error Code | Description
@@ -48,16 +48,16 @@ std::system_error|-10|too many objects
 unique_ptr<ISampler> createTextureSampler3D(Filter magFilter, Filter minFilter, TextureWrapMode modeU, TextureWrapMode modeV, TextureWrapMode modeW)
 ```
 ### Returns 
-Returns a unique pointer to an ISampler representing a 3 dimensional texture sampler
+Returns a unique pointer to an [[ISampler]] representing a 3 dimensional texture sampler
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| magFilter| Magnification filter |
-| minFilter| Minification filter |
-| modeU| Wrapmode on U axis |
-| modeV| Wrapmode on V axis |
-| modeW| Wrapmode on W axis |
+| magFilter| [[Filter\|Enums]] used when the sample rate is larger than the source|
+| minFilter| [[Filter\|Enums]] used when the sample rate is smaller than the source|
+| modeU| [Wrapmode\|Enums] on U axis |
+| modeV| [Wrapmode\|Enums] on V axis |
+| modeW| [Wrapmode\|Enums] on W axis |
 
 ### Exceptions
 Exception | Error Code | Description
