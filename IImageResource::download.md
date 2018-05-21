@@ -1,7 +1,7 @@
 ## Download image resource
 
 ```c++
-vector<char> IImageResource::download();
+std::vector<char> IImageResource::download();
 ```
 
 ### Return
