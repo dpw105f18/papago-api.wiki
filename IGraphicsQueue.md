@@ -14,7 +14,4 @@ An instance of this class an be created by using the [[createGraphicsQueue|IDevi
 | ------------- | ------------- |
 | [[submitCommands\|IGraphicsQueue::submitCommands]] | submit commands to the graphics queue and execute them |
 | [[present\|IGraphicsQueue::present]] | present the current framebuffer |
-| [[getLastRenderedImage\|IGraphicsQueue::getLastRenderedImage]] | get access to the color buffer rendered to last|
-| [[getLastRenderedDepthBuffer\|IGraphicsQueue::getLastRenderedDepthBuffer]] | get access to the depth buffer rendered to last|
-
 
