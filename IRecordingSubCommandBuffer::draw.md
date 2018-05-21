@@ -3,7 +3,7 @@
 IRecordingSubCommandBuffer& draw(size_t vertexCount, size_t instanceCount, size_t firstVertex, size_t firstInstance)
 ```
 ### Returns
-Returns a reference to the IRecordingSubCommandBuffer, which the method was called on.
+Returns a reference to the [[IRecordingSubCommandBuffer]], which the method was called on.
 
 ### Parameters
 | Parameter | Description |
