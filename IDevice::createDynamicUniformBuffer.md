@@ -3,7 +3,7 @@
 unique_ptr<IDynamicBufferResource> createDynamicUniformBuffer(size_t object_size, int object_count)
 ```
 ### Returns
-Returns a unique pointer to an [[IDynamicBufferResoure]] containing a dynamic uniform buffer
+Returns a unique pointer to an [[IDynamicBufferResource]] containing a dynamic uniform buffer
 
 ### Parameters
 | Parameter | Description |
