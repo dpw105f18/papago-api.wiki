@@ -4,6 +4,8 @@ defined in header `"idevice.hpp"`
 
 IDevice is an interface which grants use of a GPU on a given computer. It is used for creating all other API objects, which require data to be allocated on the GPU. This Excludes the parser and shaders.
 
+Because this class is related to the specific hardware, this class cannot be instantiated. Instead the program has to iterate over the already created instances in the static method [[enumerateDevices|IDevice::enumerateDevices]].
+
 ## Methods
 | Methods  | Description |
 | ------------- | ------------- |
