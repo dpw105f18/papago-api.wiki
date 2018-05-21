@@ -1,4 +1,4 @@
-This method allows resources to be bound to slots in the shaders, which are part of the render state, by name alone.
+This method allows resources to be bound to slots in the [[IShaderProgram]], which are part of the render state, by name alone.
 
 ## Binding a regular buffer
 ```c++
@@ -9,7 +9,7 @@ void bindResource(const std::string& name, IBufferResource& buffer)
 | Parameter | Description |
 | ------------- | ------------- |
 | name| Name of binding in shader|
-|buffer | Buffer resource to bind to parameter |
+|buffer | [[IBufferResource]] to bind to parameter |
 
 ## Binding a dynamic buffer
 ```c++
@@ -20,7 +20,7 @@ bindResource(const std::string& name, IDynamicBufferResource& buffer)
 | Parameter | Description |
 | ------------- | ------------- |
 | name | Name of binding in shader|
-|buffer | Buffer resource to bind to parameter |
+|buffer | [[IDynamicBufferResource]] to bind to parameter |
 
 ## Binding a combined image and sampler
 ```c++
@@ -31,5 +31,5 @@ void bindResource(const std::string& name, IImageResource& image, ISampler& samp
 | Parameter | Description |
 | ------------- | ------------- |
 | name | Name of binding in shader|
-| image | Image texture to bind |
-| sampler | Sampler used to sample from texture |
+| image | [[IImageResource]] texture to bind |
+| sampler | [[ISampler]] used to sample from texture |
