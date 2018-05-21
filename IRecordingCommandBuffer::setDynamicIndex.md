@@ -11,5 +11,5 @@ Returns a reference to the [[IRecordingCommandBuffer]], which the method was cal
 | Parameter | Description |
 | ------------- | ------------- |
 | uniformName| The name of the uniform |
-| index | The index into the dynamic buffer bound on the current IRenderPass to the uniform with uniformName |
+| index | The index into the [[IDynamicBufferResource]] bound on the current [[IRenderPass]] to the uniform with uniformName |
 
