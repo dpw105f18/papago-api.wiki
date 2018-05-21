@@ -4,7 +4,7 @@ template<typename T> unique_ptr<IBufferResource> createVertexBuffer(vector<T> ve
 ```
 
 ### Returns
-Returns a unique pointer to an IBufferResource containing a vertex buffer
+Returns a unique pointer to an [[IBufferResource]] containing a vertex buffer
 
 ### Parameters
 | Parameter | Description |
