@@ -3,14 +3,14 @@
 unique_ptr<IImageResource> createTexture2D (size_t width, size_t height, Format format)
 ```
 ### Returns
-Returns a unique pointer to an IImageResource containing a single 2D texture
+Returns a unique pointer to an [[IImageResource]] containing a single 2D texture
 
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
 | width | specifies the width of the texture. |
 | height | specifies the height of the texture. |
-| format | which format the texture will be stored as |
+| format | which [[format|Enums]] the texture will be stored as |
 
 ### Exceptions
 Exception | Error Code | Description
