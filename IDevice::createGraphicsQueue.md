@@ -30,7 +30,7 @@ int main()
    /*
    setup code omitted
    */
-   unique_ptr<ISwapChain> swapChain = // create swap chain
+   unique_ptr<ISwapchain> swapChain = // create swap chain
 
    //Create a graphics queue, which is used to execute commands.
    auto graphicsQueue = device->createGraphicsQueue(*swapChain);
