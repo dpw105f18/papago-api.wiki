@@ -5,7 +5,7 @@ uint32_t getWidth()
 ```
 
 ### Returns
-Returns width of swapchain image.
+Returns width of [[ISwapchain]] color buffer.
 
 ## Example of getWidth
 ```c++
