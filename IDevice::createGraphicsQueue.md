@@ -9,7 +9,7 @@ Returns a unique pointer to an [[IGraphicsQueue]].
 ### Parameters
 | Parameter | Description |
 | ------------- | ------------- |
-| swapChain | used to associate it with a graphicsqueue. |
+| swapChain | [[ISwapchain]] used to associate it with a graphicsqueue. |
 
 ## Exceptions
 Exception | Error Code | Description
