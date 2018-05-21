@@ -30,18 +30,33 @@ int main()
    */ 
    
    //Get the path to the GLSL-SPIRV compiler
-   auto parser = Parser("[Filepath to glslangValidator.exe]/VulkanSDK/1.0.65.0/Bin32/glslangValidator.exe");
+   auto parser = Parser(/* Filepath to glslangValidator.exe */);
 
    //Compilation of shaders
-   auto vertexShader = parser.compileVertexShader(readFile("shader/vertexShader.vert"), "main");
-   auto fragmentShader = parser.compileVertexShader(readFile("shader/fragmentShader.frag"), "main");
+   auto vertexShader = parser.compileVertexShader(
+     readFile("shader/vertexShader.vert"), 
+     "main");
+   auto fragmentShader = parser.compileVertexShader(
+     readFile("shader/fragmentShader.frag"),
+     "main");
 
    //Creation of shader program
-   auto shaderProgram = device->createShaderProgram(*vertexShader, *fragmentShader);
+   auto shaderProgram = device->createShaderProgram(
+     *vertexShader, 
+     *fragmentShader);
 
    //Create a SwapChain
-   auto swapChain = device->createSwapChain(Format::eR8G8B8A8Unorm, Format::eD32Sfloat, 3, IDevice::PresentMode::eMailbox);
+   auto swapChain = device->createSwapChain(
+     Format::eR8G8B8A8Unorm, 
+     Format::eD32Sfloat, 
+     3, 
+     IDevice::PresentMode::eMailbox);
 
    //Creation of RenderPass: This is where the getters from ISwapChain become useful.
-   auto renderPass = device->createRenderPass(*shaderProgram, swpaChain->getWidth(), swapChain->getHeight(), swapChain->getFormat(), Format::eD32Sfloat);
+   auto renderPass = device->createRenderPass(
+     *shaderProgram, 
+     swapChain->getWidth(), 
+     swapChain->getHeight(), 
+     swapChain->getFormat(), 
+     Format::eD32Sfloat);
 }
