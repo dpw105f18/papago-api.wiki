@@ -3,7 +3,7 @@
 size_t getHeight()
 ```
 ### Returns
-Returns height of surface, which is smaller than the height of the window given.
+Returns height of [[ISurface]], which is smaller than the height of the window given.
 
 ## Example of getHeight
 ```c++
